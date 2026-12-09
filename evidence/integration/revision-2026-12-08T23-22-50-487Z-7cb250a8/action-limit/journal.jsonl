@@ -1,0 +1,9 @@
+{"event":"ready","wall_time":"2026-12-08T23:27:07.198Z","setup_ms":60309}
+{"event":"scripted_decision_started","n":1,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":1,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":1,"action":{"type":"wait","target":"","value":"","reason":"scripted budget test"}}
+{"event":"action_completed","n":1,"error":null,"oracle":{"classification":"unsuccessful","complete":false,"partial":false,"ambiguous":false,"ambiguity":[],"matched":[],"reason":"No qualifying reproduction"}}
+{"event":"scripted_decision_started","n":2,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":2,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":2,"action":{"type":"wait","target":"","value":"","reason":"scripted budget test"}}
+{"event":"action_completed","n":2,"error":null,"oracle":{"classification":"unsuccessful","complete":false,"partial":false,"ambiguous":false,"ambiguity":[],"matched":[],"reason":"No qualifying reproduction"}}

@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "scope": "tests/cli.test.mjs after final UTF-8 and single-turn parser changes",
+  "tests": 6,
+  "passed": 6,
+  "failed": 0,
+  "experimental_model_calls": 0,
+  "output": "✔ CLI preserves the structured action schema and independent session flags (12.7261ms)\n✔ CLI parses observed usage and preserves additional token counters without inventing request counts (1.5716ms)\n✔ unexpected multiple completions invalidate the turn but preserve all known consumption (0.5479ms)\n✔ UTF-8 action values survive stdout split inside multibyte characters (14550.3643ms)\n✔ CLI rejects tools, missing usage, multiple turns, invalid actions and model identity conflict (1.922ms)\n✔ cross-attempt model identity is immutable and fails on unavailable/changing evidence (31.2585ms)\nℹ tests 6\nℹ suites 0\nℹ pass 6\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 28940.3184\n"
+}

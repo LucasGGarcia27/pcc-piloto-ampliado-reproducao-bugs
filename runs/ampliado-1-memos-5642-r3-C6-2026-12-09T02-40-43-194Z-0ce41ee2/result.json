@@ -1,0 +1,76 @@
+{
+  "cell_id": "ampliado-1-memos-5642-r3-C6",
+  "case_id": "memos-5642",
+  "repetition": 3,
+  "configuration": "C6",
+  "position": 4,
+  "seed": "PCC-2026-12-08-2x8x3",
+  "revision": "revisao-2",
+  "attempt_id": "ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2",
+  "mode": "experimental",
+  "transport": "codex-cli",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "resolved_model": null,
+  "identity_evidence": {
+    "effective_model": "explicit CLI --model and pinned local catalog; not an immutable backend snapshot",
+    "resolved_model": "not exposed by CLI events"
+  },
+  "valid": true,
+  "classification": "partial",
+  "actions_attempted": 2,
+  "decision_calls": 3,
+  "cli_invocations": 3,
+  "model_calls": null,
+  "observed_model_turns": 3,
+  "completed_model_turns": 3,
+  "provider_requests_observable": false,
+  "tokens": {
+    "input": 15035,
+    "cached_input": 0,
+    "output": 121
+  },
+  "raw_cli_usage": [
+    {
+      "input_tokens": 4940,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 5020,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 5075,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "unmeasured_consumption": false,
+  "provider_request_count_unknown": true,
+  "time_to_oracle_ms": null,
+  "termination": "agent_finish",
+  "infrastructure_failures": [],
+  "browser": "159.0.8154.6",
+  "setup_ms": 7787,
+  "oracle": {
+    "classification": "partial",
+    "complete": false,
+    "partial": true,
+    "ambiguous": false,
+    "ambiguity": [],
+    "matched": [
+      13
+    ],
+    "reason": "Qualifying partial symptom only"
+  },
+  "duration_ms": 41803,
+  "total_wall_ms": 50516
+}

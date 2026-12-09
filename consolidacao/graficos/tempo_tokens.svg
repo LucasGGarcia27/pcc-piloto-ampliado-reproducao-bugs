@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="640" viewBox="0 0 1050 640"><rect width="100%" height="100%" fill="white"/><g font-family="Arial,sans-serif" fill="#172b4d">
+<text x="30" y="35" font-size="21">Duracao apos READY e tokens reportados — 48 validas</text>
+<line x1="100" x2="100" y1="85" y2="510" stroke="#eee"/>
+<line x1="100" x2="875" y1="510" y2="510" stroke="#eee"/>
+<text x="85" y="535" font-size="12">0</text>
+<text x="35" y="514" font-size="12">0</text>
+<line x1="255" x2="255" y1="85" y2="510" stroke="#eee"/>
+<line x1="100" x2="875" y1="425" y2="425" stroke="#eee"/>
+<text x="240" y="535" font-size="12">6443</text>
+<text x="35" y="429" font-size="12">23</text>
+<line x1="410" x2="410" y1="85" y2="510" stroke="#eee"/>
+<line x1="100" x2="875" y1="340" y2="340" stroke="#eee"/>
+<text x="395" y="535" font-size="12">12887</text>
+<text x="35" y="344" font-size="12">45</text>
+<line x1="565" x2="565" y1="85" y2="510" stroke="#eee"/>
+<line x1="100" x2="875" y1="255" y2="255" stroke="#eee"/>
+<text x="550" y="535" font-size="12">19330</text>
+<text x="35" y="259" font-size="12">68</text>
+<line x1="720" x2="720" y1="85" y2="510" stroke="#eee"/>
+<line x1="100" x2="875" y1="170" y2="170" stroke="#eee"/>
+<text x="705" y="535" font-size="12">25774</text>
+<text x="35" y="174" font-size="12">91</text>
+<line x1="875" x2="875" y1="85" y2="510" stroke="#eee"/>
+<line x1="100" x2="875" y1="85" y2="85" stroke="#eee"/>
+<text x="860" y="535" font-size="12">32217</text>
+<text x="35" y="89" font-size="12">113</text>
+<g><title>ampliado-1-memos-5559-r1-C0</title><path d="M 298.62431822724807 346.89386013478685 L 292.62431822724807 357.89386013478685 L 304.62431822724807 357.89386013478685 Z" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5559-r1-C1</title><path d="M 538.455304387556 179.893222686785 L 532.455304387556 190.893222686785 L 544.455304387556 190.893222686785 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r1-C2</title><path d="M 774.5096140356104 196.0910486461566 L 768.5096140356104 207.0910486461566 L 780.5096140356104 207.0910486461566 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r1-C3</title><path d="M 303.6278132243739 346.1350565995844 L 297.6278132243739 357.1350565995844 L 309.6278132243739 357.1350565995844 Z" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5559-r1-C4</title><path d="M 807.681823655978 177.21862804785354 L 801.681823655978 188.21862804785354 L 813.681823655978 188.21862804785354 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r1-C5</title><path d="M 548.0052443580316 110.48148148148152 L 542.0052443580316 121.48148148148152 L 554.0052443580316 121.48148148148152 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r1-C6</title><path d="M 785.0939303756842 152.81295196760368 L 779.0939303756842 163.81295196760368 L 791.0939303756842 163.81295196760368 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r1-C7</title><path d="M 816.894989924724 201.77456225388602 L 810.894989924724 212.77456225388602 L 822.894989924724 212.77456225388602 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r2-C0</title><path d="M 298.8167603425221 324.8885576139151 L 292.8167603425221 335.8885576139151 L 304.8167603425221 335.8885576139151 Z" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5559-r2-C1</title><path d="M 538.7680228248764 186.36559145487342 L 532.7680228248764 197.36559145487342 L 544.7680228248764 197.36559145487342 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r2-C2</title><path d="M 775.0869403814326 180.55811489337333 L 769.0869403814326 191.55811489337333 L 781.0869403814326 191.55811489337333 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r2-C3</title><path d="M 303.6278132243739 302.64284209179107 L 297.6278132243739 313.64284209179107 L 309.6278132243739 313.64284209179107 Z" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5559-r2-C4</title><path d="M 808.066707886526 188.34148580891548 L 802.066707886526 199.34148580891548 L 814.066707886526 199.34148580891548 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r2-C5</title><path d="M 548.1255206800779 143.95523545271544 L 542.1255206800779 154.95523545271544 L 554.1255206800779 154.95523545271544 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r2-C6</title><path d="M 785.2863724909582 196.25257613137302 L 779.2863724909582 207.25257613137302 L 791.2863724909582 207.25257613137302 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r2-C7</title><path d="M 817.5925925925925 196.88741671280474 L 811.5925925925925 207.88741671280474 L 823.5925925925925 207.88741671280474 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r3-C0</title><path d="M 298.62431822724807 327.67208939403906 L 292.62431822724807 338.67208939403906 L 304.62431822724807 338.67208939403906 Z" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5559-r3-C1</title><path d="M 538.7199122960578 165.91921698899688 L 532.7199122960578 176.91921698899688 L 544.7199122960578 176.91921698899688 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r3-C2</title><path d="M 774.84638773734 158.40631069986347 L 768.84638773734 169.40631069986347 L 780.84638773734 169.40631069986347 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r3-C3</title><path d="M 303.67592375319236 333.03254803133575 L 297.67592375319236 344.03254803133575 L 309.67592375319236 344.03254803133575 Z" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5559-r3-C4</title><path d="M 807.4653262762947 173.4208539186966 L 801.4653262762947 184.4208539186966 L 813.4653262762947 184.4208539186966 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r3-C5</title><path d="M 548.6306812326725 169.16479250590254 L 542.6306812326725 180.16479250590254 L 554.6306812326725 180.16479250590254 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r3-C6</title><path d="M 785.5509803994601 156.56564865902584 L 779.5509803994601 167.56564865902584 L 791.5509803994601 167.56564865902584 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5559-r3-C7</title><path d="M 816.2936083144926 168.8304681760361 L 810.2936083144926 179.8304681760361 L 822.2936083144926 179.8304681760361 Z" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r1-C0</title><circle cx="374.0856826790922" cy="302.8879558743149" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r1-C1</title><circle cx="386.66658596513446" cy="268.3849337414698" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r1-C2</title><circle cx="426.64643541332214" cy="349.67082333674864" r="5" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5642-r1-C3</title><circle cx="425.5639485149056" cy="295.84460622825236" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r1-C4</title><circle cx="550.1461628904558" cy="301.8962522441493" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r1-C5</title><circle cx="436.53314908552744" cy="280.7211258682268" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r1-C6</title><circle cx="465.44757690545623" cy="349.45670550750833" r="5" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5642-r1-C7</title><circle cx="600.878715529582" cy="313.23322783445167" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r2-C0</title><circle cx="374.3262353231848" cy="214.17555841222764" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r2-C1</title><circle cx="387.46040969063995" cy="288.63972909697344" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r2-C2</title><circle cx="427.1275407015073" cy="324.3335468766462" r="5" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5642-r2-C3</title><circle cx="424.36118529444263" cy="283.63237705526603" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r2-C4</title><circle cx="550.2183286836835" cy="262.1454650683445" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r2-C5</title><circle cx="437.6156359839441" cy="229.7648389621795" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r2-C6</title><circle cx="464.48536632908593" cy="345.6814700972188" r="5" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5642-r2-C7</title><circle cx="600.686273414308" cy="280.6535097116246" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r3-C0</title><circle cx="374.8313958757792" cy="299.7212658734452" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r3-C1</title><circle cx="386.5944201719066" cy="288.2377886105048" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r3-C2</title><circle cx="426.7907669997777" cy="342.6913333941437" r="5" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5642-r3-C3</title><circle cx="425.0587879623111" cy="302.3470266214973" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r3-C4</title><circle cx="550.170218154865" cy="301.6520827897525" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r3-C5</title><circle cx="437.42319386867" cy="306.03210715631724" r="5" fill="#2369bd"/></g>
+<g><title>ampliado-1-memos-5642-r3-C6</title><circle cx="464.58158738672296" cy="352.9689891976782" r="5" fill="#e3a52d"/></g>
+<g><title>ampliado-1-memos-5642-r3-C7</title><circle cx="601.0711576448562" cy="297.824257035439" r="5" fill="#2369bd"/></g>
+<text x="180" y="575" font-size="14">Tokens de entrada + saida (cache incluido na entrada)</text>
+<text x="30" y="70" font-size="14">Duracao (s)</text>
+<text x="30" y="620" font-size="12">Azul: completa; amarelo: parcial. Circulo: 5642; triangulo: 5559. Invalida excluida.</text>
+</g></svg>

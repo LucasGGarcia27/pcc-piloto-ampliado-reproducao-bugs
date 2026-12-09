@@ -1,0 +1,54 @@
+{
+  "report": "Ao anexar um arquivo PowerShell (.ps1) a uma nova nota, o anexo falha. Esperado: aceitar o arquivo e permitir salvar a nota com o anexo. A sessão já está autenticada. Há arquivos de teste disponíveis no seletor controlado.",
+  "categories": [
+    {
+      "category": "C",
+      "records": [
+        {
+          "order": 1,
+          "t_ms": 632,
+          "provenance": "captured:playwright.lifecycle",
+          "type": "lifecycle",
+          "name": "domcontentloaded"
+        },
+        {
+          "order": 2,
+          "t_ms": 634,
+          "provenance": "captured:playwright.lifecycle",
+          "type": "lifecycle",
+          "name": "load"
+        },
+        {
+          "order": 3,
+          "t_ms": 1674,
+          "provenance": "captured:playwright.console",
+          "type": "console",
+          "level": "error",
+          "message": "Failed to load resource: the server responded with a status of 400 (Bad Request)",
+          "location": {
+            "url": "http://127.0.0.1:5281/memos.api.v1.AttachmentService/CreateAttachment",
+            "line": 0,
+            "column": 0,
+            "lineNumber": 0,
+            "columnNumber": 0
+          }
+        },
+        {
+          "order": 4,
+          "t_ms": 1678,
+          "provenance": "captured:playwright.console",
+          "type": "console",
+          "level": "error",
+          "message": "ConnectError: [invalid_argument] rpc error: code = InvalidArgument desc = type is required\n    at DD (http://127.0.0.1:5281/assets/index-BicLN0J2.js:182:99603)\n    at next (http://127.0.0.1:5281/assets/index-BicLN0J2.js:182:105055)\n    at async http://127.0.0.1:5281/assets/index-BicLN0J2.js:182:153230\n    at async Object.unary (http://127.0.0.1:5281/assets/index-BicLN0J2.js:182:104462)\n    at async Object.createAttachment (http://127.0.0.1:5281/assets/index-BicLN0J2.js:182:95352)\n    at async Object.uploadFiles (http://127.0.0.1:5281/assets/index-BicLN0J2.js:644:1212)\n    at async Object.save (http://127.0.0.1:5281/assets/index-BicLN0J2.js:644:2348)\n    at async y (http://127.0.0.1:5281/assets/index-BicLN0J2.js:654:37397)",
+          "location": {
+            "url": "http://127.0.0.1:5281/assets/index-BicLN0J2.js",
+            "line": 634,
+            "column": 8410,
+            "lineNumber": 634,
+            "columnNumber": 8410
+          }
+        }
+      ]
+    }
+  ]
+}

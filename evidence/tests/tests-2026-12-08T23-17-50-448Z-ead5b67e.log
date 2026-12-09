@@ -1,0 +1,80 @@
+✔ CLI preserves the structured action schema and independent session flags (13.4415ms)
+✔ CLI parses observed usage and preserves additional token counters without inventing request counts (1.7516ms)
+✔ CLI rejects tools, missing usage, multiple turns, invalid actions and model identity conflict (2.7589ms)
+✔ cross-attempt model identity is immutable and fails on unavailable/changing evidence (41.2672ms)
+✔ 48 unique cells, balanced repetitions, reproducible seed and shuffled blocks (128.5155ms)
+✔ all eight packets contain exactly authorized categories, no researcher notes (4.7419ms)
+✔ sensitive records are recursively redacted (0.5257ms)
+✔ broker rejects script, path traversal, arbitrary keys and unknown action types (1.4312ms)
+✖ model transport exposes no tools, file IDs, prior responses or internal case configuration (2.6473ms)
+✔ provider usage keeps cached input as a subset and rejects hidden tool calls (1.0419ms)
+✔ fractional remaining deadline works with an offline provider stub (1.8152ms)
+✔ evidence is write-once and concurrent run lock excludes another runner (53.7909ms)
+✔ resume never reruns valid failures; invalid attempts need explicit replacement (1.3487ms)
+✔ oracle cannot declare success from agent text or unrelated HTTP error (1.8217ms)
+✔ upload oracle recognizes actual RPC envelope and distinguishes missing UI evidence (1.3872ms)
+✔ positive search accepts complete protobuf JSON {}, exact queries, stable UI and same intact fixture (8.2354ms)
+✔ partial search requires a proved lowercase empty result, not an absent response (1.9956ms)
+✔ ambiguous search: missing body (1.1333ms)
+✔ ambiguous search: JSON null (3.607ms)
+✔ ambiguous search: array instead of response (0.7357ms)
+✔ ambiguous search: memos null (1.2456ms)
+✔ ambiguous search: memos not array (2.7651ms)
+✔ ambiguous search: unexpected error envelope (0.8049ms)
+✔ ambiguous search: incomplete pagination (0.6942ms)
+✔ ambiguous search: pending body (0.9305ms)
+✔ ambiguous search: non-JSON (0.5575ms)
+✔ ambiguous search: no successful status (0.4141ms)
+✔ search rejects alternative trajectory: fixture deleted before query (0.5342ms)
+✔ search rejects alternative trajectory: fixture deleted after query (0.4539ms)
+✔ search rejects alternative trajectory: fixture content changed (0.5468ms)
+✔ search rejects alternative trajectory: different memo with same text (0.5268ms)
+✔ search rejects alternative trajectory: extra false filter (0.4267ms)
+✔ search rejects alternative trajectory: unrelated request method (0.482ms)
+✔ search rejects alternative trajectory: stale mismatching URL (0.8194ms)
+✔ search rejects alternative trajectory: UI contains reference in lowercase search (0.8074ms)
+✔ search rejects alternative trajectory: response later than UI snapshot (0.4137ms)
+✔ search rejects alternative trajectory: UI not settled (0.4284ms)
+✔ search rejects alternative trajectory: pending competing search (0.3433ms)
+✔ search rejects alternative trajectory: request during snapshot (0.3541ms)
+✔ search rejects alternative trajectory: superseding unrelated search (0.3389ms)
+✔ positive upload requires matched action, unchanged draft and available attachment list (0.9351ms)
+✔ upload rejects false full reproduction: unavailable attachments (0.5761ms)
+✔ upload rejects false full reproduction: persisted attachment (0.3631ms)
+✔ upload rejects false full reproduction: draft replaced after failure (0.2212ms)
+✔ upload rejects false full reproduction: old error followed by unrelated action (0.2046ms)
+✔ upload rejects false full reproduction: response after UI (0.1984ms)
+✔ unavailable upload body is ambiguous, never a qualifying native error (0.4049ms)
+✔ different upload errors and MIME/filename changes do not prove this bug (0.5218ms)
+✔ private list parsing accepts only complete typed protobuf JSON (0.4824ms)
+ℹ tests 49
+ℹ suites 0
+ℹ pass 48
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 14540.4988
+
+✖ failing tests:
+
+test at piloto-ampliado\revisoes\revisao-2\tests\infrastructure.test.mjs:26:1
+✖ model transport exposes no tools, file IDs, prior responses or internal case configuration (2.6473ms)
+  AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+  
+  0 !== 15
+  
+      at TestContext.<anonymous> (file:///[USER_HOME]/Desktop/PCC-Piloto/piloto-ampliado/revisoes/revisao-2/tests/infrastructure.test.mjs:27:145)
+      at Test.runInAsyncScope (node:async_hooks:227:14)
+      at Test.run (node:internal/test_runner/test:1402:25)
+      at Test.processPendingSubtests (node:internal/test_runner/test:974:18)
+      at Test.postRun (node:internal/test_runner/test:1542:19)
+      at Test.run (node:internal/test_runner/test:1467:12)
+      at async Test.processPendingSubtests (node:internal/test_runner/test:974:7) {
+    generatedMessage: true,
+    code: 'ERR_ASSERTION',
+    actual: 0,
+    expected: 15,
+    operator: 'strictEqual',
+    diff: 'simple'
+  }

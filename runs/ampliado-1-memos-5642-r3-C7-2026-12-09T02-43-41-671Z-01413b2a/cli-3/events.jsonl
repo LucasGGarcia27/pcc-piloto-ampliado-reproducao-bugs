@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"00000000-0000-0000-0000-000000000100"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"type\":\"click\",\"target\":\"47\",\"value\":\"\",\"reason\":\"Salvar a nova nota com o anexo PowerShell para reproduzir o comportamento relatado.\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":"[REDACTED]","cached_input_tokens":"[REDACTED]","cache_write_input_tokens":"[REDACTED]","output_tokens":"[REDACTED]","reasoning_output_tokens":"[REDACTED]"}}

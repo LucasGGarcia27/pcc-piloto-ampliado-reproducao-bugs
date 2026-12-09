@@ -1,0 +1,3 @@
+{"event":"ready","wall_time":"2026-12-08T23:26:05.801Z","setup_ms":60741}
+{"event":"scripted_decision_started","n":1,"transport":"codex-cli"}
+{"event":"infrastructure_failure","message":"INJECTED_INFRASTRUCTURE_TEST: provider unavailable","unmeasured_consumption":false}

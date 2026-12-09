@@ -1,0 +1,386 @@
+[
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C1",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C1",
+    "position": 1,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C7",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C7",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C4",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C4",
+    "position": 3,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C3",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C3",
+    "position": 4,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C5",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C5",
+    "position": 5,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C6",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C6",
+    "position": 6,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C0",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C0",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r1-C2",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C2",
+    "position": 8,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C1",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C1",
+    "position": 1,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C3",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C3",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C6",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C6",
+    "position": 3,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C4",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C4",
+    "position": 4,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C7",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C7",
+    "position": 5,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C5",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C5",
+    "position": 6,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C2",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C2",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r2-C0",
+    "case_id": "memos-5642",
+    "repetition": 2,
+    "configuration": "C0",
+    "position": 8,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C4",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C4",
+    "position": 1,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C2",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C2",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C1",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C1",
+    "position": 3,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C6",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C6",
+    "position": 4,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C0",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C0",
+    "position": 5,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C3",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C3",
+    "position": 6,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C7",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C7",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5642-r3-C5",
+    "case_id": "memos-5642",
+    "repetition": 3,
+    "configuration": "C5",
+    "position": 8,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C3",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C3",
+    "position": 1,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C6",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C6",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C2",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C2",
+    "position": 3,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C4",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C4",
+    "position": 4,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C7",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C7",
+    "position": 5,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C0",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C0",
+    "position": 6,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C1",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C1",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r1-C5",
+    "case_id": "memos-5559",
+    "repetition": 1,
+    "configuration": "C5",
+    "position": 8,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C3",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C3",
+    "position": 1,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C5",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C5",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C4",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C4",
+    "position": 3,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C6",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C6",
+    "position": 4,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C7",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C7",
+    "position": 5,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C2",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C2",
+    "position": 6,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C1",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C1",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r2-C0",
+    "case_id": "memos-5559",
+    "repetition": 2,
+    "configuration": "C0",
+    "position": 8,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C0",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C0",
+    "position": 1,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C6",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C6",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C1",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C1",
+    "position": 3,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C7",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C7",
+    "position": 4,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C4",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C4",
+    "position": 5,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C2",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C2",
+    "position": 6,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C3",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C3",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  {
+    "cell_id": "ampliado-1-memos-5559-r3-C5",
+    "case_id": "memos-5559",
+    "repetition": 3,
+    "configuration": "C5",
+    "position": 8,
+    "seed": "PCC-2026-12-08-2x8x3"
+  }
+]

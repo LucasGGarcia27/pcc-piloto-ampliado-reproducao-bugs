@@ -1,0 +1,14 @@
+{
+  "prior_manifest_sha256": "0b90c490751dd6f21700ce32174fec19a21dcaf4b3cec583b0fa58fb0564f914",
+  "prior_manifest": "../../frozen/manifest.json",
+  "prior_protocol_sha256": "3aa773a700cf01e4bf0083f38ab5cab9d90c33f9560dc3b2c2ce787cbc20f7d0",
+  "unchanged_design": [
+    "cases",
+    "configurations",
+    "repetitions",
+    "seed",
+    "version",
+    "browser",
+    "reference_packet"
+  ]
+}

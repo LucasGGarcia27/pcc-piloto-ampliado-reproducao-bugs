@@ -1,0 +1,1 @@
+import fs from 'node:fs';import path from 'node:path';const d=process.argv.at(-1);fs.writeFileSync(path.join(d,'checkpoint-0.json'),JSON.stringify({classification:'unsuccessful',time_to_oracle_ms:null}));fs.writeFileSync(path.join(d,'journal.jsonl'),JSON.stringify({event:'ready'})+'\n');process.send({event:'ready'});setInterval(()=>{},1000);

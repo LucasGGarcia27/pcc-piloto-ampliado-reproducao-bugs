@@ -1,0 +1,83 @@
+{
+  "cell_id": "ampliado-1-memos-5642-r2-C3",
+  "case_id": "memos-5642",
+  "repetition": 2,
+  "configuration": "C3",
+  "position": 2,
+  "seed": "PCC-2026-12-08-2x8x3",
+  "revision": "revisao-2",
+  "attempt_id": "ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb",
+  "mode": "experimental",
+  "transport": "codex-cli",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "resolved_model": null,
+  "identity_evidence": {
+    "effective_model": "explicit CLI --model and pinned local catalog; not an immutable backend snapshot",
+    "resolved_model": "not exposed by CLI events"
+  },
+  "valid": true,
+  "classification": "complete",
+  "actions_attempted": 3,
+  "decision_calls": 4,
+  "cli_invocations": 4,
+  "model_calls": null,
+  "observed_model_turns": 4,
+  "completed_model_turns": 4,
+  "provider_requests_observable": false,
+  "tokens": {
+    "input": 13320,
+    "cached_input": 0,
+    "output": 164
+  },
+  "raw_cli_usage": [
+    {
+      "input_tokens": 3240,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 44,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 3291,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 3366,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 3423,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 41,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "unmeasured_consumption": false,
+  "provider_request_count_unknown": true,
+  "time_to_oracle_ms": 45393,
+  "termination": "agent_finish",
+  "infrastructure_failures": [],
+  "browser": "159.0.8154.6",
+  "setup_ms": 7918,
+  "oracle": {
+    "classification": "complete",
+    "complete": true,
+    "partial": false,
+    "ambiguous": false,
+    "ambiguity": [],
+    "matched": [
+      13
+    ],
+    "reason": "Correlated native failure and verified private/UI state"
+  },
+  "duration_ms": 60261,
+  "total_wall_ms": 68797
+}

@@ -1,0 +1,54 @@
+{
+  "decision": {
+    "type": "click",
+    "target": "47",
+    "value": "",
+    "reason": "Salvar a nova nota com o anexo PowerShell para reproduzir a falha relatada."
+  },
+  "usage": {
+    "input": 3371,
+    "cached_input": 0,
+    "output": 43
+  },
+  "raw_usage": {
+    "input_tokens": 3371,
+    "cached_input_tokens": 0,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 43,
+    "reasoning_output_tokens": 0
+  },
+  "raw_usage_events": [
+    {
+      "input_tokens": 3371,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "thread_id": "00000000-0000-0000-0000-0000000000f1",
+  "observed_turns": 1,
+  "completed_turns": 1,
+  "native_tool_calls": 0,
+  "resolved_model": null,
+  "identity_conflict": false,
+  "model_calls": null,
+  "provider_requests_observable": false,
+  "unmeasured_consumption": false,
+  "status": "completed",
+  "cli_duration_ms": 10748,
+  "identity": {
+    "transport": "codex-cli",
+    "requested_model": "gpt-6-astra",
+    "reasoning_effort": "low",
+    "cli_version": "0.162.0-alpha.17.2",
+    "cli_sha256": "f5521b058ca08e249afd3b25b4681e81100181d92e73aa6b94bb8e75c2aa487b",
+    "catalog_sha256": "f1e824c18b8cff7fff57c98bab91ea8a9a3789a25518c62d686554437d9590ff",
+    "effective_model": "gpt-6-astra",
+    "resolved_model": null
+  },
+  "identity_evidence": {
+    "effective_model": "explicit CLI --model and pinned local catalog; not an immutable backend snapshot",
+    "resolved_model": "not exposed by CLI events"
+  }
+}

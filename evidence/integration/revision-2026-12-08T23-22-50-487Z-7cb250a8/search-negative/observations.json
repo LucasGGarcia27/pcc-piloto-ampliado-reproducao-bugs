@@ -1,0 +1,442 @@
+[
+  {
+    "action_number": 1,
+    "t_ms": 1704,
+    "before": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": ""
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 1256,
+      "ui_captured_ms": 1356,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 12,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 12,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    },
+    "state": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": "alpha"
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 1704,
+      "ui_captured_ms": 1822,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 12,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 12,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    }
+  },
+  {
+    "action_number": 2,
+    "t_ms": 2925,
+    "before": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": "alpha"
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 2460,
+      "ui_captured_ms": 2553,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 12,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 12,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    },
+    "state": {
+      "url": "http://127.0.0.1:5281/?filter=contentSearch%3Aalpha",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\nalpha\n\nAlpha\nPCC controle ASCII",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": ""
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 2925,
+      "ui_captured_ms": 3050,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    }
+  },
+  {
+    "action_number": 3,
+    "t_ms": 4213,
+    "before": {
+      "url": "http://127.0.0.1:5281/?filter=contentSearch%3Aalpha",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\nalpha\n\nAlpha\nPCC controle ASCII",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": ""
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 3721,
+      "ui_captured_ms": 3819,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    },
+    "state": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": ""
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 4213,
+      "ui_captured_ms": 4334,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    }
+  },
+  {
+    "action_number": 4,
+    "t_ms": 5540,
+    "before": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": ""
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 5120,
+      "ui_captured_ms": 5217,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    },
+    "state": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": "Alpha"
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 5540,
+      "ui_captured_ms": 5663,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    }
+  },
+  {
+    "action_number": 5,
+    "t_ms": 6798,
+    "before": {
+      "url": "http://127.0.0.1:5281/",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\n\nAlpha\nPCC controle ASCII\n\nБлины\nPCC receita de teste",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": "Alpha"
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 6355,
+      "ui_captured_ms": 6449,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 13,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    },
+    "state": {
+      "url": "http://127.0.0.1:5281/?filter=contentSearch%3AAlpha",
+      "text": "November 2026\nSun\nMon\nTue\nWed\nThu\nFri\nSat\n29\n30\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21\n22\n23\n24\n25\n26\n27\n28\n29\n30\n31\n1\n2\nShortcuts\nTags\n\nYou can create tags by inputting `#tag`.\n\nPrivate\nSave\nAlpha\n\nAlpha\nPCC controle ASCII",
+      "inputs": [
+        {
+          "type": "text",
+          "placeholder": "Search memos...",
+          "value": ""
+        },
+        {
+          "type": "textarea",
+          "placeholder": "Any thoughts...",
+          "value": ""
+        },
+        {
+          "type": "file",
+          "placeholder": "",
+          "value": ""
+        }
+      ],
+      "snapshot_start_ms": 6798,
+      "ui_captured_ms": 6923,
+      "stable": true,
+      "boundary_start": {
+        "last_business_order": 14,
+        "pending_search_orders": []
+      },
+      "boundary_end": {
+        "last_business_order": 14,
+        "pending_search_orders": []
+      },
+      "fixture": {
+        "name": "memos/8cR8SyR8oU6potBpakifkW",
+        "content": "Блины\nPCC receita de teste",
+        "present": true,
+        "unchanged": true
+      },
+      "attachments": {
+        "available": true,
+        "items": []
+      }
+    }
+  }
+]

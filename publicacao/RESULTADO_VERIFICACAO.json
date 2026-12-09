@@ -1,0 +1,100 @@
+{
+  "manifest_verified": false,
+  "security": {
+    "files_scanned": 3346,
+    "extensions": {
+      "": 1,
+      ".md": 15,
+      ".txt": 232,
+      ".json": 2435,
+      ".sha256": 6,
+      ".py": 7,
+      ".mjs": 38,
+      ".svg": 3,
+      ".csv": 10,
+      ".jsonl": 288,
+      ".png": 196,
+      ".log": 114,
+      ".ps1": 1
+    },
+    "json_documents": 2435,
+    "jsonl_records": 1874,
+    "png_checked": 196,
+    "svg_checked": 3,
+    "sensitive_json_keys": {},
+    "exceptions": [
+      {
+        "file": "SANITIZACAO_PUBLICA.md",
+        "rule": "email",
+        "count": 1,
+        "reason": "original synthetic sanitization fixture"
+      },
+      {
+        "file": "SANITIZACAO_PUBLICA.md",
+        "rule": "bearer",
+        "count": 1,
+        "reason": "original synthetic sanitization fixture"
+      },
+      {
+        "file": "publicacao/verificar_publicacao.py",
+        "rule": "email",
+        "count": 1,
+        "reason": "original synthetic sanitization fixture"
+      },
+      {
+        "file": "publicacao/verificar_publicacao.py",
+        "rule": "bearer",
+        "count": 1,
+        "reason": "original synthetic sanitization fixture"
+      },
+      {
+        "file": "scripts/memos.mjs",
+        "rule": "assigned_secret",
+        "count": 1,
+        "reason": "explicit redaction placeholder"
+      },
+      {
+        "file": "tests/infrastructure.test.mjs",
+        "rule": "email",
+        "count": 2,
+        "reason": "original synthetic sanitization fixture"
+      },
+      {
+        "file": "tests/infrastructure.test.mjs",
+        "rule": "bearer",
+        "count": 2,
+        "reason": "original synthetic sanitization fixture"
+      }
+    ],
+    "findings": [],
+    "limitations": [
+      "Pattern-based static detection; no proof of absolute absence",
+      "PNG metadata and CRC checked; no OCR or steganography analysis",
+      "Visual inspection is separately documented and sampled"
+    ]
+  },
+  "planned_cells": 48,
+  "packets": 16,
+  "csv_rows": 49,
+  "valid": 48,
+  "invalid": 1,
+  "classifications": {
+    "partial": 12,
+    "complete": 36
+  },
+  "oracle_recalculation": {
+    "attempts": 49,
+    "valid": 48,
+    "invalid": 1,
+    "complete": 36,
+    "partial": 12,
+    "unsuccessful": 0,
+    "checkpoints": 171,
+    "packets": 49,
+    "inference_calls": 0,
+    "experimental_attempts_started": 0
+  },
+  "experimental_attempts_started": 0,
+  "inference_calls": 0,
+  "snapshot_note": "Static scan immediately before final manifest sealing; rerun the public verifier for current bytes including reports and manifest."
+}

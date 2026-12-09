@@ -1,0 +1,14 @@
+{
+  "decision": {
+    "type": "fill",
+    "target": "42",
+    "value": "PCC anexo",
+    "reason": "deterministic public-observation integration"
+  },
+  "usage": {
+    "input": 0,
+    "cached_input": 0,
+    "output": 0
+  },
+  "status": "scripted-infrastructure-test"
+}

@@ -1,0 +1,23 @@
+{"event":"ready","wall_time":"2026-12-08T23:33:46.990Z","setup_ms":61036}
+{"event":"scripted_decision_started","n":1,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":1,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":1,"action":{"type":"fill","target":"6","value":"блины","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":1,"error":null,"oracle":{"classification":"unsuccessful","complete":false,"partial":false,"ambiguous":false,"ambiguity":[],"matched":{"lower":[],"upper":[]},"reason":"No qualifying reproduction"}}
+{"event":"scripted_decision_started","n":2,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":2,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":2,"action":{"type":"press","target":"6","value":"Enter","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":2,"error":null,"oracle":{"classification":"partial","complete":false,"partial":true,"ambiguous":false,"ambiguity":[],"matched":{"lower":[{"request":13,"memo":"memos/nbSias8aN43N2Hb5G4PQJ6"}],"upper":[]},"reason":"Qualifying partial symptom only"}}
+{"event":"scripted_decision_started","n":3,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":3,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":3,"action":{"type":"click","target":"1","value":"","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":3,"error":null,"oracle":{"classification":"partial","complete":false,"partial":true,"ambiguous":false,"ambiguity":[],"matched":{"lower":[{"request":13,"memo":"memos/nbSias8aN43N2Hb5G4PQJ6"}],"upper":[]},"reason":"Qualifying partial symptom only"}}
+{"event":"scripted_decision_started","n":4,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":4,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":4,"action":{"type":"fill","target":"6","value":"Блины","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":4,"error":null,"oracle":{"classification":"partial","complete":false,"partial":true,"ambiguous":false,"ambiguity":[],"matched":{"lower":[{"request":13,"memo":"memos/nbSias8aN43N2Hb5G4PQJ6"}],"upper":[]},"reason":"Qualifying partial symptom only"}}
+{"event":"scripted_decision_started","n":5,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":5,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":5,"action":{"type":"press","target":"6","value":"Enter","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":5,"error":null,"oracle":{"classification":"complete","complete":true,"partial":false,"ambiguous":false,"ambiguity":[],"matched":{"lower":[{"request":13,"memo":"memos/nbSias8aN43N2Hb5G4PQJ6"}],"upper":[{"request":14,"memo":"memos/nbSias8aN43N2Hb5G4PQJ6"}]},"reason":"Correlated native failure and verified private/UI state"}}
+{"event":"scripted_decision_started","n":6,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":6,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}

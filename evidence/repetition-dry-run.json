@@ -1,0 +1,226 @@
+{
+  "passed": true,
+  "checked_at": "2026-12-09T02:10:26.935637+00:00",
+  "method": "CLI dry-run only; no test suite or model invoked",
+  "executor_revision": "revisao-3",
+  "protocol_revision": "revisao-2",
+  "dry_runs": [
+    {
+      "case_id": "memos-5642",
+      "repetition": null,
+      "exit_code": 0,
+      "cells": 24,
+      "cell_ids": [
+        "ampliado-1-memos-5642-r1-C1",
+        "ampliado-1-memos-5642-r1-C7",
+        "ampliado-1-memos-5642-r1-C4",
+        "ampliado-1-memos-5642-r1-C3",
+        "ampliado-1-memos-5642-r1-C5",
+        "ampliado-1-memos-5642-r1-C6",
+        "ampliado-1-memos-5642-r1-C0",
+        "ampliado-1-memos-5642-r1-C2",
+        "ampliado-1-memos-5642-r2-C1",
+        "ampliado-1-memos-5642-r2-C3",
+        "ampliado-1-memos-5642-r2-C6",
+        "ampliado-1-memos-5642-r2-C4",
+        "ampliado-1-memos-5642-r2-C7",
+        "ampliado-1-memos-5642-r2-C5",
+        "ampliado-1-memos-5642-r2-C2",
+        "ampliado-1-memos-5642-r2-C0",
+        "ampliado-1-memos-5642-r3-C4",
+        "ampliado-1-memos-5642-r3-C2",
+        "ampliado-1-memos-5642-r3-C1",
+        "ampliado-1-memos-5642-r3-C6",
+        "ampliado-1-memos-5642-r3-C0",
+        "ampliado-1-memos-5642-r3-C3",
+        "ampliado-1-memos-5642-r3-C7",
+        "ampliado-1-memos-5642-r3-C5"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": 1,
+      "exit_code": 0,
+      "cells": 8,
+      "cell_ids": [
+        "ampliado-1-memos-5642-r1-C1",
+        "ampliado-1-memos-5642-r1-C7",
+        "ampliado-1-memos-5642-r1-C4",
+        "ampliado-1-memos-5642-r1-C3",
+        "ampliado-1-memos-5642-r1-C5",
+        "ampliado-1-memos-5642-r1-C6",
+        "ampliado-1-memos-5642-r1-C0",
+        "ampliado-1-memos-5642-r1-C2"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": 2,
+      "exit_code": 0,
+      "cells": 8,
+      "cell_ids": [
+        "ampliado-1-memos-5642-r2-C1",
+        "ampliado-1-memos-5642-r2-C3",
+        "ampliado-1-memos-5642-r2-C6",
+        "ampliado-1-memos-5642-r2-C4",
+        "ampliado-1-memos-5642-r2-C7",
+        "ampliado-1-memos-5642-r2-C5",
+        "ampliado-1-memos-5642-r2-C2",
+        "ampliado-1-memos-5642-r2-C0"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": 3,
+      "exit_code": 0,
+      "cells": 8,
+      "cell_ids": [
+        "ampliado-1-memos-5642-r3-C4",
+        "ampliado-1-memos-5642-r3-C2",
+        "ampliado-1-memos-5642-r3-C1",
+        "ampliado-1-memos-5642-r3-C6",
+        "ampliado-1-memos-5642-r3-C0",
+        "ampliado-1-memos-5642-r3-C3",
+        "ampliado-1-memos-5642-r3-C7",
+        "ampliado-1-memos-5642-r3-C5"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5559",
+      "repetition": null,
+      "exit_code": 0,
+      "cells": 24,
+      "cell_ids": [
+        "ampliado-1-memos-5559-r1-C3",
+        "ampliado-1-memos-5559-r1-C6",
+        "ampliado-1-memos-5559-r1-C2",
+        "ampliado-1-memos-5559-r1-C4",
+        "ampliado-1-memos-5559-r1-C7",
+        "ampliado-1-memos-5559-r1-C0",
+        "ampliado-1-memos-5559-r1-C1",
+        "ampliado-1-memos-5559-r1-C5",
+        "ampliado-1-memos-5559-r2-C3",
+        "ampliado-1-memos-5559-r2-C5",
+        "ampliado-1-memos-5559-r2-C4",
+        "ampliado-1-memos-5559-r2-C6",
+        "ampliado-1-memos-5559-r2-C7",
+        "ampliado-1-memos-5559-r2-C2",
+        "ampliado-1-memos-5559-r2-C1",
+        "ampliado-1-memos-5559-r2-C0",
+        "ampliado-1-memos-5559-r3-C0",
+        "ampliado-1-memos-5559-r3-C6",
+        "ampliado-1-memos-5559-r3-C1",
+        "ampliado-1-memos-5559-r3-C7",
+        "ampliado-1-memos-5559-r3-C4",
+        "ampliado-1-memos-5559-r3-C2",
+        "ampliado-1-memos-5559-r3-C3",
+        "ampliado-1-memos-5559-r3-C5"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5559",
+      "repetition": 1,
+      "exit_code": 0,
+      "cells": 8,
+      "cell_ids": [
+        "ampliado-1-memos-5559-r1-C3",
+        "ampliado-1-memos-5559-r1-C6",
+        "ampliado-1-memos-5559-r1-C2",
+        "ampliado-1-memos-5559-r1-C4",
+        "ampliado-1-memos-5559-r1-C7",
+        "ampliado-1-memos-5559-r1-C0",
+        "ampliado-1-memos-5559-r1-C1",
+        "ampliado-1-memos-5559-r1-C5"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5559",
+      "repetition": 2,
+      "exit_code": 0,
+      "cells": 8,
+      "cell_ids": [
+        "ampliado-1-memos-5559-r2-C3",
+        "ampliado-1-memos-5559-r2-C5",
+        "ampliado-1-memos-5559-r2-C4",
+        "ampliado-1-memos-5559-r2-C6",
+        "ampliado-1-memos-5559-r2-C7",
+        "ampliado-1-memos-5559-r2-C2",
+        "ampliado-1-memos-5559-r2-C1",
+        "ampliado-1-memos-5559-r2-C0"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5559",
+      "repetition": 3,
+      "exit_code": 0,
+      "cells": 8,
+      "cell_ids": [
+        "ampliado-1-memos-5559-r3-C0",
+        "ampliado-1-memos-5559-r3-C6",
+        "ampliado-1-memos-5559-r3-C1",
+        "ampliado-1-memos-5559-r3-C7",
+        "ampliado-1-memos-5559-r3-C4",
+        "ampliado-1-memos-5559-r3-C2",
+        "ampliado-1-memos-5559-r3-C3",
+        "ampliado-1-memos-5559-r3-C5"
+      ],
+      "order_matches_frozen_plan": true,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": "0",
+      "invalid_argument_rejected": true,
+      "exit_code": 1,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": "4",
+      "invalid_argument_rejected": true,
+      "exit_code": 1,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": "x",
+      "invalid_argument_rejected": true,
+      "exit_code": 1,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": "missing",
+      "invalid_argument_rejected": true,
+      "exit_code": 1,
+      "inference_calls": 0
+    },
+    {
+      "case_id": "memos-5642",
+      "repetition": "duplicate",
+      "invalid_argument_rejected": true,
+      "exit_code": 1,
+      "inference_calls": 0
+    }
+  ],
+  "successful_selections": 8,
+  "invalid_argument_checks": 5,
+  "inference_calls": 0,
+  "experimental_attempts_started": 0,
+  "previous_revision_manifest_unchanged": true,
+  "protocol_and_plan_unchanged": true
+}

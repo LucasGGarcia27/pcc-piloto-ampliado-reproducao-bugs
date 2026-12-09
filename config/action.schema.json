@@ -1,0 +1,8 @@
+{
+  "type":"object","additionalProperties":false,
+  "required":["type","target","value","reason"],
+  "properties":{
+    "type":{"type":"string","enum":["click","dblclick","fill","press","upload","reload","wait","finish"]},
+    "target":{"type":"string"},"value":{"type":"string"},"reason":{"type":"string"}
+  }
+}

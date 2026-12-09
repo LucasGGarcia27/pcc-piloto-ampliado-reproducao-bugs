@@ -1,0 +1,71 @@
+2026/12/08 23:41:36 INFO initializing new database with latest schema file=migration/sqlite/LATEST.sql
+2026/12/08 23:41:36 INFO database initialized successfully schemaVersion=0.25.1
+2026/12/08 23:41:36 INFO background runners started goroutines=9
+Memos 0.25.3 started successfully!
+Data directory: [USER_HOME]\Desktop\PCC-Piloto\piloto-ampliado\revisoes\revisao-3\runs\ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a\backend
+Database driver: sqlite
+Mode: prod
+Server running on 127.0.0.1:5281
+Access your memos at: http://127.0.0.1:5281
+
+Documentation: https://usememos.com
+Source code: https://github.com/usememos/memos
+
+Happy note-taking!
+2026/12/08 23:41:36 INFO OK method=/memos.api.v1.UserService/CreateUser
+2026/12/08 23:41:36 INFO OK method=/memos.api.v1.AuthService/SignIn
+2026/12/08 23:41:36 INFO OK method=/memos.api.v1.MemoService/CreateMemo
+2026/12/08 23:41:36 INFO OK method=/memos.api.v1.MemoService/CreateMemo
+2026/12/08 23:41:36 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:36 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:41:38 INFO client error method=/memos.api.v1.AuthService/GetCurrentUser error="unauthenticated: authentication required"
+2026/12/08 23:41:38 INFO OK method=/memos.api.v1.InstanceService/GetInstanceProfile
+2026/12/08 23:41:38 INFO OK method=/memos.api.v1.InstanceService/GetInstanceSetting
+2026/12/08 23:41:38 INFO OK method=/memos.api.v1.InstanceService/GetInstanceSetting
+2026/12/08 23:41:38 INFO client error method=/memos.api.v1.AuthService/RefreshToken error="unauthenticated: rpc error: code = Unauthenticated desc = refresh token not found"
+2026/12/08 23:41:39 INFO OK method=/memos.api.v1.IdentityProviderService/ListIdentityProviders
+2026/12/08 23:41:39 INFO OK method=/memos.api.v1.AuthService/SignIn
+2026/12/08 23:41:39 INFO OK method=/memos.api.v1.AuthService/GetCurrentUser
+2026/12/08 23:41:39 INFO OK method=/memos.api.v1.UserService/ListUserSettings
+2026/12/08 23:41:39 INFO OK method=/memos.api.v1.ShortcutService/ListShortcuts
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.AuthService/GetCurrentUser
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.InstanceService/GetInstanceProfile
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.InstanceService/GetInstanceSetting
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.InstanceService/GetInstanceSetting
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.ShortcutService/ListShortcuts
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.UserService/ListUserSettings
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.UserService/ListUserNotifications
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.ShortcutService/ListShortcuts
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.UserService/ListUserSettings
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.UserService/GetUserStats
+2026/12/08 23:41:40 INFO OK method=/memos.api.v1.UserService/GetUserStats
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.InstanceService/GetInstanceProfile
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.AuthService/GetCurrentUser
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.UserService/ListUserSettings
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.ShortcutService/ListShortcuts
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.InstanceService/GetInstanceSetting
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.InstanceService/GetInstanceSetting
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.UserService/ListUserSettings
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.UserService/ListUserNotifications
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.UserService/GetUserStats
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.ShortcutService/ListShortcuts
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.UserService/GetUserStats
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:41:41 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:55 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:41:55 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:41:55 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:41:55 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:42:09 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:42:09 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:42:10 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:42:10 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:42:23 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:42:23 INFO OK method=/memos.api.v1.MemoService/ListMemos
+2026/12/08 23:42:23 INFO client error method=/memos.api.v1.AttachmentService/CreateAttachment error="invalid_argument: rpc error: code = InvalidArgument desc = type is required"
+2026/12/08 23:42:23 INFO OK method=/memos.api.v1.AttachmentService/ListAttachments
+2026/12/08 23:42:23 INFO OK method=/memos.api.v1.MemoService/ListMemos

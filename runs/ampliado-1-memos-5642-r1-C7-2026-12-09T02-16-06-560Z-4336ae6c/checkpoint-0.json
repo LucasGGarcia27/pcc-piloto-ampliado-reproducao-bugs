@@ -1,0 +1,384 @@
+{
+  "classification": "unsuccessful",
+  "oracle": {
+    "classification": "unsuccessful"
+  },
+  "time_to_oracle_ms": null,
+  "metrics": {
+    "cell_id": "ampliado-1-memos-5642-r1-C7",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C7",
+    "position": 2,
+    "seed": "PCC-2026-12-08-2x8x3",
+    "revision": "revisao-2",
+    "attempt_id": "ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c",
+    "mode": "experimental",
+    "transport": "codex-cli",
+    "model_requested": "gpt-6-astra",
+    "reasoning_effort": "low",
+    "resolved_model": null,
+    "identity_evidence": null,
+    "valid": true,
+    "classification": null,
+    "actions_attempted": 0,
+    "decision_calls": 0,
+    "cli_invocations": 0,
+    "model_calls": null,
+    "observed_model_turns": 0,
+    "completed_model_turns": 0,
+    "provider_requests_observable": false,
+    "tokens": {
+      "input": 0,
+      "cached_input": 0,
+      "output": 0
+    },
+    "raw_cli_usage": [],
+    "unmeasured_consumption": false,
+    "provider_request_count_unknown": true,
+    "time_to_oracle_ms": null,
+    "termination": null,
+    "infrastructure_failures": [],
+    "browser": "159.0.8154.6",
+    "setup_ms": 8191
+  },
+  "observations": [],
+  "records": {
+    "A": [],
+    "B": [
+      {
+        "order": 1,
+        "action_id": 0,
+        "t_ms": 692,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.InstanceService/GetInstanceProfile",
+        "query": {},
+        "request_json": {},
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 747,
+        "response_json": {
+          "owner": "users/1",
+          "version": "0.25.3",
+          "mode": "prod"
+        },
+        "response_t_ms": 763
+      },
+      {
+        "order": 2,
+        "action_id": 0,
+        "t_ms": 751,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.UserService/ListUserSettings",
+        "query": {},
+        "request_json": {
+          "parent": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 828,
+        "response_json": {
+          "settings": [
+            {
+              "name": "users/1/settings/unknown",
+              "generalSetting": {
+                "locale": "en",
+                "memoVisibility": "PRIVATE"
+              }
+            }
+          ],
+          "totalSize": 1
+        },
+        "response_t_ms": 881
+      },
+      {
+        "order": 3,
+        "action_id": 0,
+        "t_ms": 753,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.ShortcutService/ListShortcuts",
+        "query": {},
+        "request_json": {
+          "parent": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 827,
+        "response_json": {},
+        "response_t_ms": 880
+      },
+      {
+        "order": 4,
+        "action_id": 0,
+        "t_ms": 754,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.InstanceService/GetInstanceSetting",
+        "query": {},
+        "request_json": {
+          "name": "instance/settings/GENERAL"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 826,
+        "response_json": {
+          "name": "instance/settings/GENERAL",
+          "generalSetting": {}
+        },
+        "response_t_ms": 880
+      },
+      {
+        "order": 5,
+        "action_id": 0,
+        "t_ms": 755,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.InstanceService/GetInstanceSetting",
+        "query": {},
+        "request_json": {
+          "name": "instance/settings/MEMO_RELATED"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 823,
+        "response_json": {
+          "name": "instance/settings/MEMO_RELATED",
+          "memoRelatedSetting": {
+            "contentLengthLimit": 8192,
+            "reactions": [
+              "👍",
+              "👎",
+              "❤️",
+              "🎉",
+              "😄",
+              "😕",
+              "😢",
+              "😡"
+            ]
+          }
+        },
+        "response_t_ms": 880
+      },
+      {
+        "order": 6,
+        "action_id": 0,
+        "t_ms": 838,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.UserService/ListUserNotifications",
+        "query": {},
+        "request_json": {
+          "parent": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 987,
+        "response_json": {},
+        "response_t_ms": 1049
+      },
+      {
+        "order": 7,
+        "action_id": 0,
+        "t_ms": 839,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.MemoService/ListMemos",
+        "query": {},
+        "request_json": {
+          "pageSize": 16,
+          "state": "NORMAL",
+          "orderBy": "pinned desc, display_time desc",
+          "filter": "creator_id == 1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 958,
+        "response_json": {
+          "memos": [
+            {
+              "name": "memos/HLa2jDVzWqP4NYxWXZBday",
+              "state": "NORMAL",
+              "creator": "users/1",
+              "createTime": "2026-12-09T02:16:07Z",
+              "updateTime": "2026-12-09T02:16:07Z",
+              "displayTime": "2026-12-09T02:16:07Z",
+              "content": "Alpha\nPCC controle ASCII",
+              "visibility": "PRIVATE",
+              "property": {},
+              "snippet": "Alpha PCC controle ASCII"
+            },
+            {
+              "name": "memos/oTeyUsEeVrerWf59t6yoMT",
+              "state": "NORMAL",
+              "creator": "users/1",
+              "createTime": "2026-12-09T02:16:07Z",
+              "updateTime": "2026-12-09T02:16:07Z",
+              "displayTime": "2026-12-09T02:16:07Z",
+              "content": "Блины\nPCC receita de teste",
+              "visibility": "PRIVATE",
+              "property": {},
+              "snippet": "Блины PCC receita de teste"
+            }
+          ]
+        },
+        "response_t_ms": 1039
+      },
+      {
+        "order": 8,
+        "action_id": 0,
+        "t_ms": 840,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.UserService/GetUserStats",
+        "query": {},
+        "request_json": {
+          "name": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 1039,
+        "response_json": {
+          "name": "users/1/stats",
+          "memoDisplayTimestamps": [
+            "2026-12-09T02:16:07Z",
+            "2026-12-09T02:16:07Z"
+          ],
+          "memoTypeStats": {},
+          "totalMemoCount": 2
+        },
+        "response_t_ms": 1050
+      },
+      {
+        "order": 9,
+        "action_id": 0,
+        "t_ms": 841,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.MemoService/ListMemos",
+        "query": {},
+        "request_json": {},
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 1038,
+        "response_json": {
+          "memos": [
+            {
+              "name": "memos/HLa2jDVzWqP4NYxWXZBday",
+              "state": "NORMAL",
+              "creator": "users/1",
+              "createTime": "2026-12-09T02:16:07Z",
+              "updateTime": "2026-12-09T02:16:07Z",
+              "displayTime": "2026-12-09T02:16:07Z",
+              "content": "Alpha\nPCC controle ASCII",
+              "visibility": "PRIVATE",
+              "property": {},
+              "snippet": "Alpha PCC controle ASCII"
+            },
+            {
+              "name": "memos/oTeyUsEeVrerWf59t6yoMT",
+              "state": "NORMAL",
+              "creator": "users/1",
+              "createTime": "2026-12-09T02:16:07Z",
+              "updateTime": "2026-12-09T02:16:07Z",
+              "displayTime": "2026-12-09T02:16:07Z",
+              "content": "Блины\nPCC receita de teste",
+              "visibility": "PRIVATE",
+              "property": {},
+              "snippet": "Блины PCC receita de teste"
+            }
+          ]
+        },
+        "response_t_ms": 1050
+      },
+      {
+        "order": 10,
+        "action_id": 0,
+        "t_ms": 878,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.UserService/ListUserSettings",
+        "query": {},
+        "request_json": {
+          "parent": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 958,
+        "response_json": {
+          "settings": [
+            {
+              "name": "users/1/settings/unknown",
+              "generalSetting": {
+                "locale": "en",
+                "memoVisibility": "PRIVATE"
+              }
+            }
+          ],
+          "totalSize": 1
+        },
+        "response_t_ms": 1039
+      },
+      {
+        "order": 11,
+        "action_id": 0,
+        "t_ms": 879,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.ShortcutService/ListShortcuts",
+        "query": {},
+        "request_json": {
+          "parent": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 988,
+        "response_json": {},
+        "response_t_ms": 1049
+      },
+      {
+        "order": 12,
+        "action_id": 0,
+        "t_ms": 980,
+        "provenance": "captured:playwright.request/response",
+        "method": "POST",
+        "endpoint": "/memos.api.v1.UserService/GetUserStats",
+        "query": {},
+        "request_json": {
+          "name": "users/1"
+        },
+        "status": 200,
+        "body_state": "parsed",
+        "response_headers_t_ms": 1041,
+        "response_json": {
+          "name": "users/1/stats",
+          "memoDisplayTimestamps": [
+            "2026-12-09T02:16:07Z",
+            "2026-12-09T02:16:07Z"
+          ],
+          "memoTypeStats": {},
+          "totalMemoCount": 2
+        },
+        "response_t_ms": 1051
+      }
+    ],
+    "C": [
+      {
+        "order": 1,
+        "t_ms": 557,
+        "provenance": "captured:playwright.lifecycle",
+        "type": "lifecycle",
+        "name": "domcontentloaded"
+      },
+      {
+        "order": 2,
+        "t_ms": 563,
+        "provenance": "captured:playwright.lifecycle",
+        "type": "lifecycle",
+        "name": "load"
+      }
+    ]
+  }
+}

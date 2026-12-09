@@ -1,0 +1,24 @@
+{
+  "report": "A busca de notas não ignora maiúsculas e minúsculas em texto cirílico. Esperado: encontrar a nota que contém Блины também ao procurar блины. A sessão já está autenticada e há notas de teste.",
+  "categories": [
+    {
+      "category": "C",
+      "records": [
+        {
+          "order": 1,
+          "t_ms": 512,
+          "provenance": "captured:playwright.lifecycle",
+          "type": "lifecycle",
+          "name": "domcontentloaded"
+        },
+        {
+          "order": 2,
+          "t_ms": 517,
+          "provenance": "captured:playwright.lifecycle",
+          "type": "lifecycle",
+          "name": "load"
+        }
+      ]
+    }
+  ]
+}

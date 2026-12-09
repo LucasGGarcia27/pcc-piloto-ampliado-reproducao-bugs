@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "report": "REVISAO_FINAL_PILOTO_AMPLIADO.md",
+  "report_sha256": "09a0711acc1f9ad1569898d8f49960dfc989556987d7510d34e898b9f10732fe",
+  "local_links_verified": 8,
+  "manifest_sha256": "d18a9f85802e38cac9cd94f7c84bdf1f3927c92a133419a5e1ed8bedc6566d55",
+  "protocol_files_changed_after_freeze": false,
+  "experimental_attempts": 0,
+  "inference_calls_this_check": 0
+}

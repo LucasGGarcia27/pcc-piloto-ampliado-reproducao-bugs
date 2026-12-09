@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "source": "revisao-3 only",
+  "source_files": 5352,
+  "source_bytes": 1113002566,
+  "source_files_unchanged": true,
+  "local_frozen_hashes_verified": 482,
+  "external_hashes_not_read": 1550,
+  "oracle_classifications_validated": 48,
+  "valid_cells": 48,
+  "invalid_preserved": 1,
+  "factorial_reconstruction_verified": true,
+  "svg_xml_valid": true,
+  "csv_missing_values_preserved": true,
+  "new_experimental_attempts": 0,
+  "new_inference_calls": 0
+}

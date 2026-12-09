@@ -1,0 +1,34 @@
+{
+  "date_local": "2026-12-09",
+  "source_zip_verification": {
+    "command": "python verificar_zip_sanitizado.py",
+    "status": "passed_before_public_changes",
+    "files_covered": 3326
+  },
+  "original_test_suites": {
+    "command": "node --test tests/oracle.test.mjs tests/cli.test.mjs tests/infrastructure.test.mjs tests/recovery.test.mjs",
+    "exit_code": 0,
+    "tests": 56,
+    "passed": 56,
+    "failed": 0,
+    "skipped": 0,
+    "duration_ms": 28822.3075,
+    "observed_output": "Node test runner: tests 56; pass 56; fail 0; cancelled 0; skipped 0; todo 0",
+    "transport": "offline fixtures and mocked fetch; no provider call"
+  },
+  "visual_review": {
+    "method": "Five full-size existing screenshots reviewed; both bugs represented; no personal data or credentials observed in sample",
+    "scope": "sample only; all 196 PNGs additionally checked structurally",
+    "files": [
+      "runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/action-1.png",
+      "runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/action-2.png",
+      "runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/action-1.png",
+      "runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/action-2.png",
+      "runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/action-3.png"
+    ]
+  },
+  "python_version": "3.13.5",
+  "experimental_attempts_started": 0,
+  "inference_calls": 0,
+  "node_version": "v24.22.1"
+}

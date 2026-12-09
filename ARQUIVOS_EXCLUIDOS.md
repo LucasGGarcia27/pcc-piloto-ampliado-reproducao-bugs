@@ -1,0 +1,3093 @@
+# Arquivos excluidos do ZIP
+
+Exclusoes apenas da copia compartilhada; nenhum arquivo original foi removido.
+
+- 2056 arquivos: Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+
+## Lista nominal
+
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/goals_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/goals_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/memories_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/memories_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/memories_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/memories_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/memories_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/memories_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/action-limit/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/action-limit/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/action-limit/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/invalid-target/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/invalid-target/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/invalid-target/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/provider-error/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/provider-error/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/provider-error/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-complete/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-complete/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-complete/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-negative/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-negative/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-negative/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-partial/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-partial/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/search-partial/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/upload/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/upload/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/upload/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/search-complete/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/search-complete/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/search-complete/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/search-partial/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/search-partial/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/search-partial/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/decision-timeout/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/decision-timeout/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/decision-timeout/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/output-limit/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/output-limit/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/output-limit/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/goals_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/goals_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/memories_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/memories_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/backend/memos_prod.db — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/backend/memos_prod.db-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/backend/memos_prod.db-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/logs_2.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/logs_2.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/goals_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/logs_2.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/memories_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/queue_1.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/queue_1.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/queue_1.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/state_5.sqlite — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/state_5.sqlite-shm — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/state/state_5.sqlite-wal — Banco/estado local do CLI ou Memos; pode conter autenticacao e metadados privados
+
+## Arquivos com redacao na copia
+
+- bootstrap.py: perfil_usuario_windows
+- config/cli.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/events.jsonl: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/invocation.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/invocation/transport-result.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/request-1.json: identificador_sessao, perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-11-27-000Z-dc5990ee/validation.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/events.jsonl: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/invocation.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/invocation/transport-result.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/request-1.json: identificador_sessao, perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-22-37-750Z-513fed03/validation.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/events.jsonl: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/invocation.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/invocation/transport-result.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/request-1.json: identificador_sessao, perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-24-58-366Z-c9ec450e/validation.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/events.jsonl: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/invocation.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/invocation/transport-result.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/request-1.json: identificador_sessao, perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-28-35-849Z-13748caa/validation.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/events.jsonl: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/invocation.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/invocation/transport-result.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/request-1.json: identificador_sessao, perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-32-45-555Z-81a656ca/validation.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/events.jsonl: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/invocation.json: perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/invocation/transport-result.json: identificador_sessao
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/request-1.json: identificador_sessao, perfil_usuario_windows
+- evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/validation.json: identificador_sessao
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/events.jsonl: identificador_sessao
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/invocation.json: perfil_usuario_windows
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/transport-result.json: identificador_sessao
+- evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/validation.json: identificador_sessao
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/provider-error/result.json: perfil_usuario_windows
+- evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/summary.json: perfil_usuario_windows
+- evidence/tests/tests-2026-12-08T23-17-50-448Z-ead5b67e.log: perfil_usuario_windows
+- evidence/watchdog/test-2026-12-09T01-02-16-798Z-35537c3a/attempt/worker.json: pid_local
+- evidence/watchdog/test-2026-12-09T01-08-27-740Z-034bf42c/attempt/worker.json: pid_local
+- evidence/watchdog/test-2026-12-09T01-08-27-740Z-034bf42c/valid-budget/worker.json: pid_local
+- frozen/validation.json: perfil_usuario_windows
+- REVISAO_FINAL_PILOTO_AMPLIADO.md: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C0-2026-12-09T02-55-27-047Z-ef38f10b/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C1-2026-12-09T02-56-19-002Z-e42e72bf/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C2-2026-12-09T02-50-53-168Z-6a52e259/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C4-2026-12-09T02-52-23-031Z-aa2e4cc8/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C5-2026-12-09T02-57-53-082Z-f800cf46/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C6-2026-12-09T02-49-12-647Z-60a421e8/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r1-C7-2026-12-09T02-53-58-188Z-56545d29/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C0-2026-12-09T03-12-09-011Z-cb771cc0/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C1-2026-12-09T03-10-35-246Z-c57dece0/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C2-2026-12-09T03-09-00-482Z-494fb7e8/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C3-2026-12-09T03-01-36-889Z-922a16ee/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C4-2026-12-09T03-04-26-313Z-20a0fedb/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C5-2026-12-09T03-02-43-248Z-a434502e/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C6-2026-12-09T03-05-59-216Z-f752c829/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r2-C7-2026-12-09T03-07-30-139Z-ac0e3965/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C0-2026-12-09T03-18-40-154Z-ce18e613/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C1-2026-12-09T03-21-17-601Z-0e8bff86/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C3-2026-12-09T03-34-47-896Z-6dae7f95/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/result.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-24-34-688Z-ad623108/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C4-2026-12-09T03-31-27-595Z-8403e4cd/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C5-2026-12-09T03-35-41-164Z-904dd481/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C6-2026-12-09T03-19-36-202Z-c95a04b2/worker.json: pid_local
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-5/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/cli-6/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/decision-5.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/decision-6.json: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5559-r3-C7-2026-12-09T03-22-56-574Z-7bbf08eb/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C0-2026-12-09T02-21-15-665Z-c2f2eb37/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C1-2026-12-09T02-14-51-218Z-4caad38a/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C2-2026-12-09T02-22-17-425Z-6a24ce3f/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C3-2026-12-09T02-18-10-910Z-add71693/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C4-2026-12-09T02-17-08-257Z-815d5021/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C5-2026-12-09T02-19-15-105Z-89975d23/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C6-2026-12-09T02-20-25-142Z-5b180b98/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r1-C7-2026-12-09T02-16-06-560Z-4336ae6c/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C0-2026-12-09T02-34-05-250Z-c8cf7230/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C1-2026-12-09T02-26-07-299Z-4cb6a483/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C2-2026-12-09T02-33-07-122Z-633e876f/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C3-2026-12-09T02-27-13-926Z-79ced8bb/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C4-2026-12-09T02-29-15-209Z-384df7ab/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C5-2026-12-09T02-31-41-676Z-68b4fac7/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C6-2026-12-09T02-28-23-421Z-b260b3c9/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r2-C7-2026-12-09T02-30-31-309Z-0db35f62/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C0-2026-12-09T02-41-34-436Z-5cb4ad0a/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C1-2026-12-09T02-39-37-322Z-dd0ddbf2/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C2-2026-12-09T02-38-44-033Z-ae368db6/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C3-2026-12-09T02-42-38-679Z-eee3d072/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C4-2026-12-09T02-37-39-517Z-a51be046/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C5-2026-12-09T02-44-47-114Z-acdb8a1c/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C6-2026-12-09T02-40-43-194Z-0ce41ee2/worker.json: pid_local
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-1/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-2/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-3/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/events.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/invocation.json: perfil_usuario_windows
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/cli-4/transport-result.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/decision-1.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/decision-2.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/decision-3.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/decision-4.json: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/journal.jsonl: identificador_sessao
+- runs/ampliado-1-memos-5642-r3-C7-2026-12-09T02-43-41-671Z-01413b2a/worker.json: pid_local
+- scripts/memos.mjs: senha_fixture_local
+- scripts/report.py: perfil_usuario_windows
+- consolidacao/auditoria-recalculada.json: perfil_usuario_windows, identificador_sessao
+- consolidacao/integridade-originais-antes.json: identificador_sessao
+- REVISAO_FINAL_PILOTO_AMPLIADO.md.sha256: hash_da_copia_sanitizada

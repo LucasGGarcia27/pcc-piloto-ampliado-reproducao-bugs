@@ -1,0 +1,11 @@
+{"event":"ready","wall_time":"2026-12-08T23:34:53.709Z","setup_ms":59735}
+{"event":"scripted_decision_started","n":1,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":1,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":1,"action":{"type":"fill","target":"6","value":"блины","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":1,"error":null,"oracle":{"classification":"unsuccessful","complete":false,"partial":false,"ambiguous":false,"ambiguity":[],"matched":{"lower":[],"upper":[]},"reason":"No qualifying reproduction"}}
+{"event":"scripted_decision_started","n":2,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":2,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":2,"action":{"type":"press","target":"6","value":"Enter","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":2,"error":null,"oracle":{"classification":"partial","complete":false,"partial":true,"ambiguous":false,"ambiguity":[],"matched":{"lower":[{"request":13,"memo":"memos/CbmG5BvvJ3bXg89rkE56bC"}],"upper":[]},"reason":"Qualifying partial symptom only"}}
+{"event":"scripted_decision_started","n":3,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":3,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}

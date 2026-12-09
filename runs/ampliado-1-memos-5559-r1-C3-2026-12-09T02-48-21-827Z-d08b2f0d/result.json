@@ -1,0 +1,82 @@
+{
+  "cell_id": "ampliado-1-memos-5559-r1-C3",
+  "case_id": "memos-5559",
+  "repetition": 1,
+  "configuration": "C3",
+  "position": 1,
+  "seed": "PCC-2026-12-08-2x8x3",
+  "revision": "revisao-2",
+  "attempt_id": "ampliado-1-memos-5559-r1-C3-2026-12-09T02-48-21-827Z-d08b2f0d",
+  "mode": "experimental",
+  "transport": "codex-cli",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "resolved_model": null,
+  "identity_evidence": {
+    "effective_model": "explicit CLI --model and pinned local catalog; not an immutable backend snapshot",
+    "resolved_model": "not exposed by CLI events"
+  },
+  "valid": true,
+  "classification": "partial",
+  "actions_attempted": 2,
+  "decision_calls": 3,
+  "cli_invocations": 3,
+  "model_calls": null,
+  "observed_model_turns": 3,
+  "completed_model_turns": 3,
+  "provider_requests_observable": false,
+  "tokens": {
+    "input": 8338,
+    "cached_input": 0,
+    "output": 127
+  },
+  "raw_cli_usage": [
+    {
+      "input_tokens": 2777,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 2811,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 42,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 2750,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 46,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "unmeasured_consumption": false,
+  "provider_request_count_unknown": true,
+  "time_to_oracle_ms": null,
+  "termination": "agent_finish",
+  "infrastructure_failures": [],
+  "browser": "159.0.8154.6",
+  "setup_ms": 7502,
+  "oracle": {
+    "classification": "partial",
+    "complete": false,
+    "partial": true,
+    "ambiguous": false,
+    "ambiguity": [],
+    "matched": {
+      "lower": [
+        {
+          "request": 13,
+          "memo": "memos/GzWrJvfFZQWBgDiYiiLotz"
+        }
+      ],
+      "upper": []
+    },
+    "reason": "Qualifying partial symptom only"
+  },
+  "duration_ms": 42025,
+  "total_wall_ms": 50210
+}

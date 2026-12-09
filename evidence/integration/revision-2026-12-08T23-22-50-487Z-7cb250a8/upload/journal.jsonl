@@ -1,0 +1,15 @@
+{"event":"ready","wall_time":"2026-12-08T23:23:52.995Z","setup_ms":62474}
+{"event":"scripted_decision_started","n":1,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":1,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":1,"action":{"type":"fill","target":"42","value":"PCC anexo","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":1,"error":null,"oracle":{"classification":"unsuccessful","complete":false,"partial":false,"ambiguous":false,"ambiguity":[],"matched":[],"reason":"No qualifying reproduction"}}
+{"event":"scripted_decision_started","n":2,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":2,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":2,"action":{"type":"upload","target":"44","value":"exemplo.ps1","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":2,"error":null,"oracle":{"classification":"unsuccessful","complete":false,"partial":false,"ambiguous":false,"ambiguity":[],"matched":[],"reason":"No qualifying reproduction"}}
+{"event":"scripted_decision_started","n":3,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":3,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}
+{"event":"action_started","n":3,"action":{"type":"click","target":"47","value":"","reason":"deterministic public-observation integration"}}
+{"event":"action_completed","n":3,"error":null,"oracle":{"classification":"complete","complete":true,"partial":false,"ambiguous":false,"ambiguity":[],"matched":[13],"reason":"Correlated native failure and verified private/UI state"}}
+{"event":"scripted_decision_started","n":4,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":4,"usage":{"input":0,"cached_input":0,"output":0},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}

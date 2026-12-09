@@ -1,0 +1,3 @@
+{"event":"ready","wall_time":"2026-12-08T23:42:08.934Z","setup_ms":60893}
+{"event":"scripted_decision_started","n":1,"transport":"codex-cli"}
+{"event":"scripted_decision_completed","n":1,"usage":{"input":100,"cached_input":0,"output":17000},"raw_usage":null,"observed_turns":0,"completed_turns":0,"thread_id":null,"identity":null,"unmeasured_consumption":false}

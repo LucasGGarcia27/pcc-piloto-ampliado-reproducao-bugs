@@ -1,0 +1,108 @@
+{
+  "cell_id": "ampliado-1-memos-5559-r3-C2",
+  "case_id": "memos-5559",
+  "repetition": 3,
+  "configuration": "C2",
+  "position": 6,
+  "seed": "PCC-2026-12-08-2x8x3",
+  "revision": "revisao-2",
+  "attempt_id": "ampliado-1-memos-5559-r3-C2-2026-12-09T03-33-08-108Z-12b0a9af",
+  "mode": "experimental",
+  "transport": "codex-cli",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "resolved_model": null,
+  "identity_evidence": {
+    "effective_model": "explicit CLI --model and pinned local catalog; not an immutable backend snapshot",
+    "resolved_model": "not exposed by CLI events"
+  },
+  "valid": true,
+  "classification": "complete",
+  "actions_attempted": 5,
+  "decision_calls": 6,
+  "cli_invocations": 6,
+  "model_calls": null,
+  "observed_model_turns": 6,
+  "completed_model_turns": 6,
+  "provider_requests_observable": false,
+  "tokens": {
+    "input": 27817,
+    "cached_input": 0,
+    "output": 237
+  },
+  "raw_cli_usage": [
+    {
+      "input_tokens": 4574,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 4608,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 38,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 4541,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 41,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 4674,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 39,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 4713,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 43,
+      "reasoning_output_tokens": 0
+    },
+    {
+      "input_tokens": 4707,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 37,
+      "reasoning_output_tokens": 0
+    }
+  ],
+  "unmeasured_consumption": false,
+  "provider_request_count_unknown": true,
+  "time_to_oracle_ms": 75502,
+  "termination": "agent_finish",
+  "infrastructure_failures": [],
+  "browser": "159.0.8154.6",
+  "setup_ms": 6541,
+  "oracle": {
+    "classification": "complete",
+    "complete": true,
+    "partial": false,
+    "ambiguous": false,
+    "ambiguity": [],
+    "matched": {
+      "lower": [
+        {
+          "request": 13,
+          "memo": "memos/nR4sMCdJz2R2dcF6LuaCqZ"
+        }
+      ],
+      "upper": [
+        {
+          "request": 14,
+          "memo": "memos/nR4sMCdJz2R2dcF6LuaCqZ"
+        }
+      ]
+    },
+    "reason": "Correlated native failure and verified private/UI state"
+  },
+  "duration_ms": 92000,
+  "total_wall_ms": 99057
+}

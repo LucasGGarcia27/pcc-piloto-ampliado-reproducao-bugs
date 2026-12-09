@@ -1,0 +1,20 @@
+{
+  "new_database": true,
+  "application_commit": "874a4a71420f0beb6d8a4d7fe44dd57e78460979",
+  "memos": [
+    {
+      "name": "memos/iy6Zuq4jW245YKhtetDFxn",
+      "content": "Alpha\nPCC controle ASCII"
+    },
+    {
+      "name": "memos/6Fe8jcm6xq3TNQUCUFq2fZ",
+      "content": "Блины\nPCC receita de teste"
+    }
+  ],
+  "initial_attachments": 0,
+  "expected_contents": [
+    "Блины\nPCC receita de teste",
+    "Alpha\nPCC controle ASCII"
+  ],
+  "verified": true
+}

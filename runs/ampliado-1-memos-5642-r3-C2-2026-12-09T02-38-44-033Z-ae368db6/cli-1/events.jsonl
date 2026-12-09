@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"00000000-0000-0000-0000-0000000000ec"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"type\":\"upload\",\"target\":\"44\",\"value\":\"exemplo.ps1\",\"reason\":\"Reproduzir a tentativa de anexar o arquivo PowerShell à nova nota.\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":"[REDACTED]","cached_input_tokens":"[REDACTED]","cache_write_input_tokens":"[REDACTED]","output_tokens":"[REDACTED]","reasoning_output_tokens":"[REDACTED]"}}

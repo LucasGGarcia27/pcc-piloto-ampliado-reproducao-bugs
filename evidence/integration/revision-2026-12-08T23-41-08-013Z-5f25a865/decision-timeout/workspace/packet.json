@@ -1,0 +1,4 @@
+{
+  "report": "Ao anexar um arquivo PowerShell (.ps1) a uma nova nota, o anexo falha. Esperado: aceitar o arquivo e permitir salvar a nota com o anexo. A sessão já está autenticada. Há arquivos de teste disponíveis no seletor controlado.",
+  "categories": []
+}

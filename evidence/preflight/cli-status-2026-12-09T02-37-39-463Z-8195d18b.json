@@ -1,0 +1,15 @@
+{
+  "checked_at": "2026-12-09T02:37:39.442Z",
+  "ready": true,
+  "transport": "codex-cli",
+  "model": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "binary_ok": true,
+  "version_ok": true,
+  "authenticated_with_chatgpt": true,
+  "low_supported": true,
+  "inference_calls": 0,
+  "credentials_read_or_copied": false,
+  "api_key_required": false,
+  "note": "Uses normal CLI auth status only; no credential contents collected."
+}

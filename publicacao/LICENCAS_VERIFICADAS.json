@@ -1,0 +1,67 @@
+{
+  "date_local": "2026-12-09",
+  "playwright_installed_version": "1.65.1",
+  "playwright_declared_license": "Apache-2.0",
+  "local_license_copies": [
+    {
+      "component": "Memos affected",
+      "source_relative": "piloto-ampliado/apps/memos-874a4a71420f0beb6d8a4d7fe44dd57e78460979/LICENSE",
+      "distribution": "LICENSES/Memos-MIT.txt",
+      "sha256": "dadc85262cec40d1344736b57da50814194ff721ab98012c09cd9d35c4b8582a"
+    },
+    {
+      "component": "Memos fixed",
+      "source_relative": "piloto-ampliado/apps/memos-e1941e78435eab82871989446235f9dd5c6fe143/LICENSE",
+      "distribution": "LICENSES/Memos-MIT.txt",
+      "sha256": "dadc85262cec40d1344736b57da50814194ff721ab98012c09cd9d35c4b8582a"
+    },
+    {
+      "component": "Playwright LICENSE",
+      "source_relative": "piloto-pcc/node_modules/playwright/LICENSE",
+      "distribution": "LICENSES/Playwright-Apache-2.0.txt",
+      "sha256": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb"
+    },
+    {
+      "component": "Playwright NOTICE",
+      "source_relative": "piloto-pcc/node_modules/playwright/NOTICE",
+      "distribution": "LICENSES/Playwright-NOTICE.txt",
+      "sha256": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+    }
+  ],
+  "web_check": "Official main licenses checked for Playwright and Codex; historical Memos commit URLs unavailable via web; local snapshots inspected.",
+  "limitations": [
+    "No external binaries redistributed",
+    "No license assigned to PCC author material",
+    "Exact historical CLI build license not certified"
+  ],
+  "additional_nonredistributed_checks": [
+    {
+      "component": "Go",
+      "license": "BSD-3-Clause",
+      "source_relative": "piloto-ampliado/toolchain/go/LICENSE",
+      "sha256": "911f8f5782931320f5b8d1160a76365b83aea6447ee6c04fa6d5591467db9dad",
+      "official_source": "https://go.dev/LICENSE"
+    },
+    {
+      "component": "pnpm 10.28.0",
+      "license": "MIT",
+      "source_relative": "piloto-ampliado/toolchain/node_modules/pnpm/LICENSE",
+      "sha256": "e0a867ff513ea7be2a0ddc339ac6a031e459a38668e077b8f0e649544062f9f2"
+    },
+    {
+      "component": "Node.js",
+      "license": "MIT plus third-party licenses",
+      "official_source": "https://raw.githubusercontent.com/nodejs/node/main/LICENSE"
+    },
+    {
+      "component": "Python",
+      "license": "PSF-2.0 plus incorporated licenses",
+      "official_source": "https://docs.python.org/3/license.html"
+    },
+    {
+      "component": "Chromium",
+      "license": "BSD-3-Clause plus third-party licenses",
+      "official_source": "https://raw.githubusercontent.com/chromium/chromium/main/LICENSE"
+    }
+  ]
+}

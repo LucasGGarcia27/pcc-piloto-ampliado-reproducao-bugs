@@ -1,0 +1,4 @@
+{
+  "report": "A busca de notas não ignora maiúsculas e minúsculas em texto cirílico. Esperado: encontrar a nota que contém Блины também ao procurar блины. A sessão já está autenticada e há notas de teste.",
+  "categories": []
+}

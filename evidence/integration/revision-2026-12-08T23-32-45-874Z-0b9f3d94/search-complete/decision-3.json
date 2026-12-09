@@ -1,0 +1,14 @@
+{
+  "decision": {
+    "type": "click",
+    "target": "1",
+    "value": "",
+    "reason": "deterministic public-observation integration"
+  },
+  "usage": {
+    "input": 0,
+    "cached_input": 0,
+    "output": 0
+  },
+  "status": "scripted-infrastructure-test"
+}

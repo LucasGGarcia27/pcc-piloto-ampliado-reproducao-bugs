@@ -1,0 +1,106 @@
+{
+  "protocol": {
+    "version": "ampliado-1",
+    "seed": "PCC-2026-12-08-2x8x3",
+    "repetitions": 3,
+    "configurations": {
+      "C0": [],
+      "C1": [
+        "A"
+      ],
+      "C2": [
+        "B"
+      ],
+      "C3": [
+        "C"
+      ],
+      "C4": [
+        "A",
+        "B"
+      ],
+      "C5": [
+        "A",
+        "C"
+      ],
+      "C6": [
+        "B",
+        "C"
+      ],
+      "C7": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    "model": "gpt-6-astra",
+    "reasoning_effort": "low",
+    "transport": "codex-cli",
+    "limits": {
+      "actions": 30,
+      "model_calls": 30,
+      "trial_ms": 600000,
+      "decision_ms": 90000,
+      "action_ms": 5000,
+      "input_characters": 60000,
+      "output_tokens_per_call": null,
+      "output_tokens_total": 16000
+    },
+    "browser": {
+      "viewport": {
+        "width": 1280,
+        "height": 800
+      },
+      "locale": "en-US",
+      "timezoneId": "America/Sao_Paulo",
+      "serviceWorkers": "block"
+    },
+    "applications": {
+      "memos": {
+        "adapter": "memos",
+        "affected": "874a4a71420f0beb6d8a4d7fe44dd57e78460979",
+        "fixed": "e1941e78435eab82871989446235f9dd5c6fe143",
+        "origin": "http://127.0.0.1:5281"
+      }
+    },
+    "cases": [
+      {
+        "id": "memos-5642",
+        "application": "memos",
+        "issue": "https://github.com/usememos/memos/issues/5642",
+        "report": "Ao anexar um arquivo PowerShell (.ps1) a uma nova nota, o anexo falha. Esperado: aceitar o arquivo e permitir salvar a nota com o anexo. A sessão já está autenticada. Há arquivos de teste disponíveis no seletor controlado."
+      },
+      {
+        "id": "memos-5559",
+        "application": "memos",
+        "issue": "https://github.com/usememos/memos/issues/5559",
+        "report": "A busca de notas não ignora maiúsculas e minúsculas em texto cirílico. Esperado: encontrar a nota que contém Блины também ao procurar блины. A sessão já está autenticada e há notas de teste."
+      }
+    ],
+    "reference_packet": "first_successful_predeclared_reference_r1",
+    "stop_policy": "Stop whole block on first infrastructure failure or external interruption; preserve every attempt; replacement requires --retry-invalid and a new attempt ID. Never rerun a valid failure.",
+    "analysis": "Two cases from one SPA. Keep each case and repetition as blocks; exploratory factorial contrasts only; never pool with original TodoMVC sample.",
+    "revision": "revisao-2",
+    "token_control": {
+      "per_call_hard_limit": false,
+      "cumulative_output_limit": "soft after CLI usage is returned; may overshoot on last decision",
+      "provider_requests_exactly_observable": false
+    },
+    "revision_changes": [
+      "CLI transport via saved CLI authentication, no credential extraction",
+      "Private oracle validation of complete JSON, fixture identity and temporal correlation",
+      "Metrics and cross-attempt identity guard"
+    ]
+  },
+  "row": {
+    "cell_id": "ampliado-1-memos-5642-r1-C0",
+    "case_id": "memos-5642",
+    "repetition": 1,
+    "configuration": "C0",
+    "position": 7,
+    "seed": "PCC-2026-12-08-2x8x3"
+  },
+  "packet": {
+    "report": "Ao anexar um arquivo PowerShell (.ps1) a uma nova nota, o anexo falha. Esperado: aceitar o arquivo e permitir salvar a nota com o anexo. A sessão já está autenticada. Há arquivos de teste disponíveis no seletor controlado.",
+    "categories": []
+  }
+}

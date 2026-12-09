@@ -1,0 +1,160 @@
+{
+  "scope": "Only revision 2; parent artifacts retained",
+  "files": [
+    {
+      "file": "config/action.schema.json",
+      "previous_sha256": null,
+      "current_sha256": "8aef2350a2266e1b87265cec9227a9c5b461129581f09868800cb02ad24b6b26"
+    },
+    {
+      "file": "config/cli.json",
+      "previous_sha256": null,
+      "current_sha256": "a3baee5baa908b08fd1da9708ab3377e8dee68c8f9fc14696be9feabb5474b14"
+    },
+    {
+      "file": "config/model-catalog.json",
+      "previous_sha256": null,
+      "current_sha256": "f1e824c18b8cff7fff57c98bab91ea8a9a3789a25518c62d686554437d9590ff"
+    },
+    {
+      "file": "config/protocol.json",
+      "previous_sha256": "3aa773a700cf01e4bf0083f38ab5cab9d90c33f9560dc3b2c2ce787cbc20f7d0",
+      "current_sha256": "3e3740fa7c56e29f5a5ca7ed2f1003b1f21831be784102207f20467d61738e42"
+    },
+    {
+      "file": "scripts/browser.mjs",
+      "previous_sha256": "e2902f801815f10496810f32408dd3611a708ac6a47977a5f447c28859728784",
+      "current_sha256": "4d43ca43617e8c4807223f400616f1faa1e671548e96775f2959ec7cc8b8d21b"
+    },
+    {
+      "file": "scripts/cli-contract.mjs",
+      "previous_sha256": null,
+      "current_sha256": "53bd8786478ccea314add6b803383106dce1d6462e7bd7c7f6f7b1a5f8687573"
+    },
+    {
+      "file": "scripts/cli-smoke.mjs",
+      "previous_sha256": null,
+      "current_sha256": "2925f62692e6fc897441ad8f066c2bb965bb6d79fd364e7010dcccf566358531"
+    },
+    {
+      "file": "scripts/identity.mjs",
+      "previous_sha256": null,
+      "current_sha256": "a6dbeb5d24f4b0d065cdb839bcf8878265df82b4e3d750a42943b86554aefb00"
+    },
+    {
+      "file": "scripts/integration-revision.mjs",
+      "previous_sha256": null,
+      "current_sha256": "b1f21d4b10a4aebde896667cbe6c11fc07eedbd39c8c1255d2461b4709e7d43e"
+    },
+    {
+      "file": "scripts/memos.mjs",
+      "previous_sha256": "9c0a74d309e1b62bad11d743491cecc59ca99569af09c34aac4c1adf926b65d9",
+      "current_sha256": "a4b87a5236042b44da7e68e7690c2a5be25c1a17686ccaf974c2260f8e72e1d0"
+    },
+    {
+      "file": "scripts/model-api.mjs",
+      "previous_sha256": null,
+      "current_sha256": "18f5c2391b0c1d3421b573d23effac51205c62955734cb0a94d4fa264f503b27"
+    },
+    {
+      "file": "scripts/model-cli.mjs",
+      "previous_sha256": null,
+      "current_sha256": "33a81eb44a0cddfa77657538ae71e3450b5c1595f30e9508963464928475f9b9"
+    },
+    {
+      "file": "scripts/model.mjs",
+      "previous_sha256": "18f5c2391b0c1d3421b573d23effac51205c62955734cb0a94d4fa264f503b27",
+      "current_sha256": "9e36a17bce594ea6f6da4a82df1e0046067fcdfa7e01cb7276aace27618aa7e6"
+    },
+    {
+      "file": "scripts/oracle.mjs",
+      "previous_sha256": "988a089cb3392ed6b550e64071757d826bd1e04400274463631064b5c7bd7a97",
+      "current_sha256": "a8f2827312a98aaed0cd9f1cd6c15c77ad13b50370c117f9d0340a79801d5694"
+    },
+    {
+      "file": "scripts/preflight.mjs",
+      "previous_sha256": "d461504d9f7e41a10f834c4e3f735e01babc206399c90ce519b3c6993d412112",
+      "current_sha256": "19eebd568d63f492b4dca379065935bb6c58dfad3da01d173e52910e8f9e4fa9"
+    },
+    {
+      "file": "scripts/prepare.mjs",
+      "previous_sha256": "047aee049559777ed09af1cb62c5b64b87a134e9f3cba74313051837776481d6",
+      "current_sha256": "5c2df07e481ed7cc753ff815610eae0e60810f0e20811daee0c8522c89ea2d26"
+    },
+    {
+      "file": "scripts/process.mjs",
+      "previous_sha256": null,
+      "current_sha256": "7fb213d6f222dbd5ccf4348f3bfb400bba3579022787b9c1e53d9dc28d4c40f1"
+    },
+    {
+      "file": "scripts/rpc-shape.mjs",
+      "previous_sha256": null,
+      "current_sha256": "d2134dd8665e4f0e3a1ec05398e0c16ff764558873766abb6b1fa8c50cd07350"
+    },
+    {
+      "file": "scripts/run.mjs",
+      "previous_sha256": "532ff6577f524416c6a92191ed0273ba33c5fb369f5c5c055021fe0ab3058d40",
+      "current_sha256": "e606ce64d96eb550c2946086658c1c72814473550d831a31916d0b47800005c7"
+    },
+    {
+      "file": "scripts/runtime.mjs",
+      "previous_sha256": null,
+      "current_sha256": "2fdf01bd840e0b4481a2585964a8e262125f3dc39724d0c916713eff3a15599c"
+    },
+    {
+      "file": "scripts/summarize.mjs",
+      "previous_sha256": "0877997f47c3797c4407206a9d9e5c878caa4d7cc91297247bf255d84a16b17e",
+      "current_sha256": "487f79edf73a8bea73e8f34e5485264cae9bba6709eb30008e501f64f38e2684"
+    },
+    {
+      "file": "scripts/test-watchdog.mjs",
+      "previous_sha256": "4c51e975983717e98c3661dc7dba23af158320d2147bb772aec133c4b0a73424",
+      "current_sha256": "d047278e097aa471822251194e7d43ba7af41bf9fabf28810494cad877eb12ba"
+    },
+    {
+      "file": "scripts/test.mjs",
+      "previous_sha256": "0f235ad3e48191a28a4424532a7bb6e1355333d24d621067147a1b93deed3505",
+      "current_sha256": "af1cf3c6cfa4f7611544cf307f8ad2f0d5d603ca30a878e36517a69abbb1b0b2"
+    },
+    {
+      "file": "scripts/unlock.mjs",
+      "previous_sha256": "950ae53094d50c3dad93e9a08dbb6b3cfc46e56e4a9f8bc2eaa09d922f27efd0",
+      "current_sha256": "3305bc3a1563607ba8658e5c7feacc2c0e84725bf9521edfaddfc5a1c0c4a2b9"
+    },
+    {
+      "file": "scripts/worker.mjs",
+      "previous_sha256": "217c7344f7f4df15067d5ecb37ef7fc8a65ecfa94ef25b3389a67fb84503ec3c",
+      "current_sha256": "23c8cbbbbfced9b1fbba8f5c4db33c3044feb35e284c0c4762bef20e35f197e8"
+    },
+    {
+      "file": "tests/cli.test.mjs",
+      "previous_sha256": null,
+      "current_sha256": "f3616827f52979afeea7dca8aa2c0bbe41712c14775a35211f1c14c4c9dbf5f7"
+    },
+    {
+      "file": "tests/infrastructure.test.mjs",
+      "previous_sha256": "a65328b52e7ce2d5adc10d802d8173776966b86dbb83f3d6fffd7c259d6680f8",
+      "current_sha256": "6a5d489b5e7e12828fdcca2c990fca3fad380877b7a1738f3144d72b7ffaae9e"
+    },
+    {
+      "file": "tests/oracle-fixtures.mjs",
+      "previous_sha256": null,
+      "current_sha256": "582605ca601971b9e2307c459870eedfc70aceffc64b69c9862043f5efb62ead"
+    },
+    {
+      "file": "tests/oracle.test.mjs",
+      "previous_sha256": null,
+      "current_sha256": "9425a60a4cdcbf2726663ba7e1708037f8e535c420ba3e33a3eef0e927ec28a3"
+    },
+    {
+      "file": "tests/recovery.test.mjs",
+      "previous_sha256": null,
+      "current_sha256": "81d7a72714d26ed0f44397afcab5a74351d96676d989ac2ff2c645abd547dd06"
+    }
+  ],
+  "additional_files": [
+    "baseline.json",
+    "bootstrap.py"
+  ],
+  "methodological_difference": "CLI output per-call cap unavailable; cumulative output cap soft after returned usage."
+}

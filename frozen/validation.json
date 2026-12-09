@@ -1,0 +1,560 @@
+{
+  "unit_tests": {
+    "exit_code": 0,
+    "log": "tests-2026-12-08T23-42-41-822Z-bf3a3186.log",
+    "experimental_model_calls": 0
+  },
+  "targeted_cli": "evidence/tests/targeted-cli-final.json",
+  "distinct_current_unit_tests": 56,
+  "integration": {
+    "upload": {
+      "source": "evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "complete",
+        "cell_id": "ampliado-1-memos-5642-r1-C0",
+        "case_id": "memos-5642",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 7,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "upload",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "complete",
+        "actions_attempted": 3,
+        "decision_calls": 4,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": 3819,
+        "termination": "agent_finish",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 62474,
+        "oracle": {
+          "classification": "complete",
+          "complete": true,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": [
+            13
+          ],
+          "reason": "Correlated native failure and verified private/UI state"
+        },
+        "duration_ms": 4539,
+        "total_wall_ms": 67496
+      }
+    },
+    "invalid-target": {
+      "source": "evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "unsuccessful",
+        "cell_id": "ampliado-1-memos-5642-r1-C0",
+        "case_id": "memos-5642",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 7,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "invalid-target",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "unsuccessful",
+        "actions_attempted": 1,
+        "decision_calls": 2,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null,
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "agent_finish",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 60331,
+        "oracle": {
+          "classification": "unsuccessful",
+          "complete": false,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": [],
+          "reason": "No qualifying reproduction"
+        },
+        "duration_ms": 5463,
+        "total_wall_ms": 67032
+      }
+    },
+    "provider-error": {
+      "source": "evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": null,
+        "cell_id": "ampliado-1-memos-5642-r1-C0",
+        "case_id": "memos-5642",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 7,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "provider-error",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": false,
+        "classification": null,
+        "actions_attempted": 0,
+        "decision_calls": 1,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "infrastructure_failure",
+        "infrastructure_failures": [
+          "Error: INJECTED_INFRASTRUCTURE_TEST: provider unavailable\n    at provider (file:///[USER_HOME]/Desktop/PCC-Piloto/piloto-ampliado/revisoes/revisao-2/scripts/integration-revision.mjs:13:38)\n    at trial (file:///[USER_HOME]/Desktop/PCC-Piloto/piloto-ampliado/revisoes/revisao-2/scripts/worker.mjs:39:30)\n    at async file:///[USER_HOME]/Desktop/PCC-Piloto/piloto-ampliado/revisoes/revisao-2/scripts/integration-revision.mjs:33:16"
+        ],
+        "browser": "159.0.8154.6",
+        "setup_ms": 60741,
+        "duration_ms": 557,
+        "total_wall_ms": 61816
+      }
+    },
+    "action-limit": {
+      "source": "evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "unsuccessful",
+        "cell_id": "ampliado-1-memos-5642-r1-C0",
+        "case_id": "memos-5642",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 7,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "action-limit",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "unsuccessful",
+        "actions_attempted": 2,
+        "decision_calls": 2,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null,
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "action_limit",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 60309,
+        "oracle": {
+          "classification": "unsuccessful",
+          "complete": false,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": [],
+          "reason": "No qualifying reproduction"
+        },
+        "duration_ms": 3338,
+        "total_wall_ms": 64259
+      }
+    },
+    "search-complete": {
+      "source": "evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "complete",
+        "cell_id": "ampliado-1-memos-5559-r1-C0",
+        "case_id": "memos-5559",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 6,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "search-complete",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "complete",
+        "actions_attempted": 5,
+        "decision_calls": 6,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": 5991,
+        "termination": "agent_finish",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 61036,
+        "oracle": {
+          "classification": "complete",
+          "complete": true,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": {
+            "lower": [
+              {
+                "request": 13,
+                "memo": "memos/nbSias8aN43N2Hb5G4PQJ6"
+              }
+            ],
+            "upper": [
+              {
+                "request": 14,
+                "memo": "memos/nbSias8aN43N2Hb5G4PQJ6"
+              }
+            ]
+          },
+          "reason": "Correlated native failure and verified private/UI state"
+        },
+        "duration_ms": 6601,
+        "total_wall_ms": 68051
+      }
+    },
+    "search-partial": {
+      "source": "evidence/integration/revision-2026-12-08T23-32-45-874Z-0b9f3d94/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "partial",
+        "cell_id": "ampliado-1-memos-5559-r1-C0",
+        "case_id": "memos-5559",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 6,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "search-partial",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "partial",
+        "actions_attempted": 2,
+        "decision_calls": 3,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null,
+          null,
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "agent_finish",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 59735,
+        "oracle": {
+          "classification": "partial",
+          "complete": false,
+          "partial": true,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": {
+            "lower": [
+              {
+                "request": 13,
+                "memo": "memos/CbmG5BvvJ3bXg89rkE56bC"
+              }
+            ],
+            "upper": []
+          },
+          "reason": "Qualifying partial symptom only"
+        },
+        "duration_ms": 2926,
+        "total_wall_ms": 63171
+      }
+    },
+    "search-negative": {
+      "source": "evidence/integration/revision-2026-12-08T23-22-50-487Z-7cb250a8/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "unsuccessful",
+        "cell_id": "ampliado-1-memos-5559-r1-C0",
+        "case_id": "memos-5559",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 6,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "search-negative",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "unsuccessful",
+        "actions_attempted": 5,
+        "decision_calls": 6,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "agent_finish",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 60059,
+        "oracle": {
+          "classification": "unsuccessful",
+          "complete": false,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": {
+            "lower": [],
+            "upper": []
+          },
+          "reason": "No qualifying reproduction"
+        },
+        "duration_ms": 6881,
+        "total_wall_ms": 67372
+      }
+    },
+    "output-limit": {
+      "source": "evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "unsuccessful",
+        "cell_id": "ampliado-1-memos-5642-r1-C0",
+        "case_id": "memos-5642",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 7,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "output-limit",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "unsuccessful",
+        "actions_attempted": 0,
+        "decision_calls": 1,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 100,
+          "cached_input": 0,
+          "output": 17000
+        },
+        "raw_cli_usage": [
+          null
+        ],
+        "unmeasured_consumption": false,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "soft_output_token_limit",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 60893,
+        "oracle": {
+          "classification": "unsuccessful",
+          "complete": false,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": [],
+          "reason": "No qualifying reproduction"
+        },
+        "duration_ms": 798,
+        "total_wall_ms": 62141
+      }
+    },
+    "decision-timeout": {
+      "source": "evidence/integration/revision-2026-12-08T23-41-08-013Z-5f25a865/summary.json",
+      "result": {
+        "mode": "deterministic-infrastructure-test",
+        "passed": true,
+        "expected": "unsuccessful",
+        "cell_id": "ampliado-1-memos-5642-r1-C0",
+        "case_id": "memos-5642",
+        "repetition": 1,
+        "configuration": "C0",
+        "position": 7,
+        "seed": "PCC-2026-12-08-2x8x3",
+        "revision": "revisao-2",
+        "attempt_id": "decision-timeout",
+        "transport": "codex-cli",
+        "model_requested": "gpt-6-astra",
+        "reasoning_effort": "low",
+        "resolved_model": null,
+        "identity_evidence": null,
+        "valid": true,
+        "classification": "unsuccessful",
+        "actions_attempted": 0,
+        "decision_calls": 1,
+        "cli_invocations": 0,
+        "model_calls": 0,
+        "observed_model_turns": 0,
+        "completed_model_turns": 0,
+        "provider_requests_observable": true,
+        "tokens": {
+          "input": 0,
+          "cached_input": 0,
+          "output": 0
+        },
+        "raw_cli_usage": [
+          null
+        ],
+        "unmeasured_consumption": true,
+        "provider_request_count_unknown": false,
+        "time_to_oracle_ms": null,
+        "termination": "decision_time_limit",
+        "infrastructure_failures": [],
+        "browser": "159.0.8154.6",
+        "setup_ms": 60453,
+        "censored_last_action": true,
+        "oracle": {
+          "classification": "unsuccessful",
+          "complete": false,
+          "partial": false,
+          "ambiguous": false,
+          "ambiguity": [],
+          "matched": [],
+          "reason": "No qualifying reproduction"
+        },
+        "duration_ms": 2208,
+        "total_wall_ms": 63280
+      }
+    }
+  },
+  "watchdog": "evidence/watchdog/test-2026-12-09T01-08-27-740Z-034bf42c",
+  "offline_contract": "evidence/cli-contract/offline-2026-12-08T23-36-30-340Z-15a3ef21/validation.json",
+  "live_infrastructure": "evidence/cli-live/infrastructure-2026-12-08T23-40-27-682Z-62b64192/validation.json",
+  "preflight": "evidence/preflight/cli-status-2026-12-08T23-40-43-589Z-a16ef42c.json",
+  "preservation": "../../evidence/preservation/20261209T010500908808Z.json",
+  "parent_files_verified": 1073,
+  "original_files_verified": 7428,
+  "packets_byte_identical": 16,
+  "cells": 48,
+  "experimental_attempts": 0
+}

@@ -1,0 +1,4 @@
+{"type":"thread.started","thread_id":"00000000-0000-0000-0000-0000000000fd"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"{\"type\":\"finish\",\"target\":\"\",\"value\":\"\",\"reason\":\"A tentativa de salvar a nota com exemplo.ps1 exibiu o erro informado: type is required.\"}"}}
+{"type":"turn.completed","usage":{"input_tokens":"[REDACTED]","cached_input_tokens":"[REDACTED]","cache_write_input_tokens":"[REDACTED]","output_tokens":"[REDACTED]","reasoning_output_tokens":"[REDACTED]"}}

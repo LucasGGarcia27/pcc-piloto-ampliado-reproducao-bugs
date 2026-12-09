@@ -1,0 +1,52 @@
+{
+  "cell_id": "ampliado-1-memos-5642-r1-C0",
+  "case_id": "memos-5642",
+  "repetition": 1,
+  "configuration": "C0",
+  "position": 7,
+  "seed": "PCC-2026-12-08-2x8x3",
+  "revision": "revisao-2",
+  "attempt_id": "invalid-target",
+  "mode": "deterministic-infrastructure-test",
+  "transport": "codex-cli",
+  "model_requested": "gpt-6-astra",
+  "reasoning_effort": "low",
+  "resolved_model": null,
+  "identity_evidence": null,
+  "valid": true,
+  "classification": "unsuccessful",
+  "actions_attempted": 1,
+  "decision_calls": 2,
+  "cli_invocations": 0,
+  "model_calls": 0,
+  "observed_model_turns": 0,
+  "completed_model_turns": 0,
+  "provider_requests_observable": true,
+  "tokens": {
+    "input": 0,
+    "cached_input": 0,
+    "output": 0
+  },
+  "raw_cli_usage": [
+    null,
+    null
+  ],
+  "unmeasured_consumption": false,
+  "provider_request_count_unknown": false,
+  "time_to_oracle_ms": null,
+  "termination": "agent_finish",
+  "infrastructure_failures": [],
+  "browser": "159.0.8154.6",
+  "setup_ms": 60331,
+  "oracle": {
+    "classification": "unsuccessful",
+    "complete": false,
+    "partial": false,
+    "ambiguous": false,
+    "ambiguity": [],
+    "matched": [],
+    "reason": "No qualifying reproduction"
+  },
+  "duration_ms": 5463,
+  "total_wall_ms": 67032
+}

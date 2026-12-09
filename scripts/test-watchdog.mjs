@@ -1,0 +1,20 @@
+// Synthetic stalled worker, not an application bug and not experimental evidence.
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+import {ROOT,unique,protocol,writeNew} from './core.mjs';
+import {runOne} from './run.mjs';
+const base=path.join(ROOT,'evidence/watchdog',unique('test'));await fs.mkdir(base,{recursive:true});
+const script=path.join(base,'stalled-worker.mjs');
+await writeNew(script,"process.send({event:'ready'});setInterval(()=>{},1000);\n");
+const p=await protocol();p.limits.trial_ms=500;
+const start=performance.now();
+const result=await runOne({mode:'synthetic-watchdog',protocol:p,row:{cell_id:'SYNTHETIC-WATCHDOG-TEST',case_id:'test'},packet:{}},path.join(base,'attempt'),{workerScript:script,setupTimeout:10000});
+const elapsed=Math.round(performance.now()-start);
+assert.equal(result.termination,'hard_deadline');assert.equal(result.valid,false);assert.equal(result.model_calls,0);assert(elapsed<15000);
+await writeNew(path.join(base,'validation.json'),{passed:true,elapsed_ms:elapsed,inference_calls:0,synthetic:true});console.log(JSON.stringify({passed:true,elapsed_ms:elapsed}));
+const readyScript=path.join(base,'valid-budget-worker.mjs');
+await writeNew(readyScript,"import fs from 'node:fs';import path from 'node:path';const d=process.argv.at(-1);fs.writeFileSync(path.join(d,'checkpoint-0.json'),JSON.stringify({classification:'unsuccessful',time_to_oracle_ms:null}));fs.writeFileSync(path.join(d,'journal.jsonl'),JSON.stringify({event:'ready'})+'\\n');process.send({event:'ready'});setInterval(()=>{},1000);\n");
+const deadline=await runOne({mode:'synthetic-watchdog',protocol:p,row:{cell_id:'SYNTHETIC-VALID-BUDGET-TEST',case_id:'test'},packet:{}},path.join(base,'valid-budget'),{workerScript:readyScript,setupTimeout:10000});
+assert.equal(deadline.valid,true);assert.equal(deadline.classification,'unsuccessful');assert.equal(deadline.duration_ms,500);assert.equal(deadline.model_calls,0);
+await writeNew(path.join(base,'valid-budget-validation.json'),{passed:true,inference_calls:0,synthetic:true});console.log('Valid budget exhaustion distinguished from infrastructure failure');

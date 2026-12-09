@@ -1,0 +1,60 @@
+{
+  "report": "A busca de notas não ignora maiúsculas e minúsculas em texto cirílico. Esperado: encontrar a nota que contém Блины também ao procurar блины. A sessão já está autenticada e há notas de teste.",
+  "categories": [
+    {
+      "category": "A",
+      "records": [
+        {
+          "order": 1,
+          "t_ms": 1579,
+          "provenance": "captured:broker",
+          "type": "fill",
+          "target": "Search memos",
+          "value": "блины",
+          "executed": true,
+          "end_ms": 1606
+        },
+        {
+          "order": 2,
+          "t_ms": 1607,
+          "provenance": "captured:broker",
+          "type": "press",
+          "target": "Search memos",
+          "value": "Enter",
+          "executed": true,
+          "end_ms": 1658
+        },
+        {
+          "order": 3,
+          "t_ms": 2896,
+          "provenance": "captured:broker",
+          "type": "click",
+          "target": "Home",
+          "value": "",
+          "executed": true,
+          "end_ms": 3005
+        },
+        {
+          "order": 4,
+          "t_ms": 3432,
+          "provenance": "captured:broker",
+          "type": "fill",
+          "target": "Search memos",
+          "value": "Блины",
+          "executed": true,
+          "end_ms": 3456
+        },
+        {
+          "order": 5,
+          "t_ms": 3457,
+          "provenance": "captured:broker",
+          "type": "press",
+          "target": "Search memos",
+          "value": "Enter",
+          "executed": true,
+          "end_ms": 3520
+        }
+      ]
+    }
+  ]
+}

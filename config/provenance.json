@@ -1,0 +1,10 @@
+{
+  "A": {
+    "type_and_value": "Commands supplied by the deterministic reference script; recorded by the broker when attempted, not a passive human-interaction recorder.",
+    "target": "Human-readable researcher label supplied by the reference script; not automatically extracted from DOM in the reference batch. These labels are explicitly distinguished here from measured events.",
+    "order_t_ms_end_ms_executed_error": "Measured by the broker around execution. No success oracle or diagnosis is inserted into A."
+  },
+  "B": "Playwright request/response events for actual business XHR/fetch traffic, with authentication endpoints omitted and structured sanitization. Resource loading is excluded.",
+  "C": "Actual Playwright console, pageerror and lifecycle events. Type/provenance labels normalize the event source; no researcher-generated console messages are added.",
+  "outside_packets": "Issue metadata, candidate assessments, initial-state specification, source inspection, oracle rules and their reassessment are researcher-authored/private artifacts, never appended to the packets."
+}

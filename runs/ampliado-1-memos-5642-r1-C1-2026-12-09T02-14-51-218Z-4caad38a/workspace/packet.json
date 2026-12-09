@@ -1,0 +1,40 @@
+{
+  "report": "Ao anexar um arquivo PowerShell (.ps1) a uma nova nota, o anexo falha. Esperado: aceitar o arquivo e permitir salvar a nota com o anexo. A sessão já está autenticada. Há arquivos de teste disponíveis no seletor controlado.",
+  "categories": [
+    {
+      "category": "A",
+      "records": [
+        {
+          "order": 1,
+          "t_ms": 1511,
+          "provenance": "captured:broker",
+          "type": "fill",
+          "target": "Memo editor",
+          "value": "PCC anexo",
+          "executed": true,
+          "end_ms": 1533
+        },
+        {
+          "order": 2,
+          "t_ms": 1533,
+          "provenance": "captured:broker",
+          "type": "upload",
+          "target": "File input",
+          "value": "exemplo.ps1",
+          "executed": true,
+          "end_ms": 1567
+        },
+        {
+          "order": 3,
+          "t_ms": 1569,
+          "provenance": "captured:broker",
+          "type": "click",
+          "target": "Save",
+          "value": "",
+          "executed": true,
+          "end_ms": 1659
+        }
+      ]
+    }
+  ]
+}

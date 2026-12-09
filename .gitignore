@@ -1,0 +1,39 @@
+# Ambiente e autenticação
+.env
+.env.*
+!.env.example
+.codex/
+.aws/
+auth.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+# Runtimes externos e instalações
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.cache/
+downloads/
+toolchain/
+bin/
+apps/
+*.exe
+*.dll
+# Estado privado; evidências públicas JSON/JSONL/log/PNG são intencionais
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+profiles/
+browser-profile/
+storageState.json
+# Arquivos locais
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.tmp
