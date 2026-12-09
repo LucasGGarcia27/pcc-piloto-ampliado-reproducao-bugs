@@ -16,6 +16,11 @@
   "licensing_status": "PCC author license pending; third-party notices preserved; client catalog excluded",
   "files": [
     {
+      "file": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
       "file": ".gitignore",
       "bytes": 472,
       "sha256": "2c21620a71af4a34f9a4c4a1e02b2fa303446c7c3ae26a887c74ffd24fe8bdfe"
@@ -97,13 +102,13 @@
     },
     {
       "file": "SANITIZACAO_PUBLICA.md",
-      "bytes": 3718,
-      "sha256": "1601586a08c4ff1b09835fee4d3db37a2a57db5d65ffd620d27148da3d41ca8b"
+      "bytes": 3719,
+      "sha256": "80c6e1043fd5c9c68c0cebfa1b1d7e09ce944aa0f9d060e1003ecaac31afc1c2"
     },
     {
       "file": "THIRD_PARTY_NOTICES.md",
-      "bytes": 2074,
-      "sha256": "d48c64f55aacfbea86012927fe4bb581d89b4fb884c958f7b0d4c2e035e36eea"
+      "bytes": 2085,
+      "sha256": "32098512e8a0e2e676b6fbbf1925844b1a560bd563ce00b1d042ad7de3d7ddcb"
     },
     {
       "file": "baseline.json",
@@ -3072,8 +3077,8 @@
     },
     {
       "file": "publicacao/AUDITORIA_PUBLICACAO.md",
-      "bytes": 2723,
-      "sha256": "46cee4e3555e91a83fde43a54bf2ededeea59858096b37c8eef93112f417670d"
+      "bytes": 2811,
+      "sha256": "b57a83e07bfdc191b80a5512906300dda45178b1517309875a26922fbec5ac99"
     },
     {
       "file": "publicacao/LICENCAS_VERIFICADAS.json",
